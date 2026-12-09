@@ -1,0 +1,48 @@
+{"id": "navigate#42", "adapter": "len200_d5.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": false}
+{"id": "navigate#215", "adapter": "len200_d5.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": false}
+{"id": "navigate#174", "adapter": "len200_d5.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": false}
+{"id": "navigate#146", "adapter": "len200_d5.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": false}
+{"id": "navigate#147", "adapter": "len200_d5.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": false}
+{"id": "navigate#45", "adapter": "len200_d5.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": true}
+{"id": "navigate#103", "adapter": "len200_d5.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": false}
+{"id": "navigate#81", "adapter": "len200_d5.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": false}
+{"id": "navigate#115", "adapter": "len200_d5.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": true}
+{"id": "navigate#124", "adapter": "len200_d5.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": true}
+{"id": "navigate#249", "adapter": "len200_d5.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": true}
+{"id": "navigate#13", "adapter": "len200_d5.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": false}
+{"id": "navigate#55", "adapter": "len200_d5.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": false}
+{"id": "navigate#229", "adapter": "len200_d5.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": true}
+{"id": "navigate#12", "adapter": "len200_d5.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": true}
+{"id": "navigate#221", "adapter": "len200_d5.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": true}
+{"id": "navigate#160", "adapter": "len200_d5.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": true}
+{"id": "navigate#79", "adapter": "len200_d5.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": true}
+{"id": "navigate#127", "adapter": "len200_d5.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": true}
+{"id": "navigate#192", "adapter": "len200_d5.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": true}
+{"id": "navigate#235", "adapter": "len200_d5.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": false}
+{"id": "navigate#22", "adapter": "len200_d5.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": true}
+{"id": "navigate#198", "adapter": "len200_d5.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": true}
+{"id": "navigate#141", "adapter": "len200_d5.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": false}
+{"id": "navigate#35", "adapter": "len200_d5.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": true}
+{"id": "navigate#149", "adapter": "len200_d5.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": false}
+{"id": "navigate#59", "adapter": "len200_d5.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": true}
+{"id": "navigate#161", "adapter": "len200_d5.pt", "out": "So the answer is No", "ntok": 5, "cap": false, "pred": "No", "right": true}
+{"id": "navigate#156", "adapter": "len200_d5.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": false}
+{"id": "navigate#1", "adapter": "len200_d5.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": true}
+{"id": "snarks#43", "adapter": "len200_d5.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "snarks#167", "adapter": "len200_d5.pt", "out": "So the answer is (B)", "ntok": 7, "cap": false, "pred": "(B)", "right": true}
+{"id": "snarks#26", "adapter": "len200_d5.pt", "out": "So the answer is", "ntok": 4, "cap": false, "pred": null, "right": false}
+{"id": "snarks#122", "adapter": "len200_d5.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": false}
+{"id": "snarks#33", "adapter": "len200_d5.pt", "out": "So the answer is (A)", "ntok": 7, "cap": false, "pred": "(A)", "right": true}
+{"id": "snarks#16", "adapter": "len200_d5.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": false}
+{"id": "snarks#9", "adapter": "len200_d5.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": false}
+{"id": "snarks#2", "adapter": "len200_d5.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "snarks#38", "adapter": "len200_d5.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "snarks#143", "adapter": "len200_d5.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": false}
+{"id": "snarks#170", "adapter": "len200_d5.pt", "out": "So the answer is (A)", "ntok": 7, "cap": false, "pred": "(A)", "right": true}
+{"id": "snarks#18", "adapter": "len200_d5.pt", "out": "So the answer is (B)", "ntok": 7, "cap": false, "pred": "(B)", "right": false}
+{"id": "snarks#90", "adapter": "len200_d5.pt", "out": "So the answer is (A)", "ntok": 7, "cap": false, "pred": "(A)", "right": true}
+{"id": "snarks#63", "adapter": "len200_d5.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "snarks#104", "adapter": "len200_d5.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": false}
+{"id": "snarks#39", "adapter": "len200_d5.pt", "out": "So the answer is (B)", "ntok": 7, "cap": false, "pred": "(B)", "right": false}
+{"id": "snarks#124", "adapter": "len200_d5.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": false}
+{"id": "snarks#55", "adapter": "len200_d5.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}

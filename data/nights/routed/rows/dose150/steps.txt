@@ -1,0 +1,6 @@
+NIGHT 3000 night_2415.pt --torch_seed 1120
+habit check check_habit
+plain check check_plain_mine320 --fams causal_judgement,date_understanding,dyck_languages,geometric_shapes,hyperbaton,logical_deduction_three_objects,movie_recommendation,multistep_arithmetic_two,navigate,object_counting,penguins_in_a_table,reasoning_about_colored_objects,salient_translation_error_detection,snarks,tracking_shuffled_objects_three_objects
+plain check check_plain640 --cap 640 --chunk 32 --fams formal_fallacies,logical_deduction_five_objects,temporal_sequences,tracking_shuffled_objects_five_objects
+plain check check_plain1280 --cap 1280 --chunk 16 --fams word_sorting
+habit fresh fresh_habit

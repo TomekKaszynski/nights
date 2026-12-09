@@ -1,0 +1,6 @@
+{
+ "key": "lamp",
+ "only_questions": true,
+ "cut": 0.8887,
+ "chosen_on": "seeds 1122, 1123, 1124 + confusers (cut5.py); 1125 not used"
+}

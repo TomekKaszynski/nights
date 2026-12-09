@@ -1,0 +1,1806 @@
+{
+ "path_gate_t323_minus_p17_as_run": {
+  "points": -0.75,
+  "redraw95": [
+   -4.62,
+   3.12
+  ],
+  "parity_by_card": false,
+  "short_by": 0.75
+ },
+ "tables": {
+  "p06": {
+   "name": "Qwen3-0.6B plain (bf16)",
+   "as_run": {
+    "right": 308,
+    "n": 800,
+    "pct": 38.5,
+    "wilson95": [
+     35.2,
+     41.9
+    ],
+    "cap_hits": 15,
+    "right_while_capped": 0,
+    "unread": 5,
+    "tokens_per_answer": 164.3
+   },
+   "with_reread": {
+    "right": 309,
+    "n": 800,
+    "pct": 38.62,
+    "wilson95": [
+     35.3,
+     42.0
+    ],
+    "cap_hits": 9,
+    "right_while_capped": 0,
+    "unread": 1,
+    "tokens_per_answer": 169.5
+   },
+   "per_job_as_run": {
+    "causal_judgement": 24,
+    "date_understanding": 15,
+    "dyck_languages": 1,
+    "formal_fallacies": 22,
+    "geometric_shapes": 7,
+    "hyperbaton": 23,
+    "logical_deduction_five_objects": 22,
+    "logical_deduction_three_objects": 16,
+    "movie_recommendation": 17,
+    "multistep_arithmetic_two": 27,
+    "navigate": 19,
+    "object_counting": 16,
+    "penguins_in_a_table": 17,
+    "reasoning_about_colored_objects": 19,
+    "salient_translation_error_detection": 7,
+    "snarks": 19,
+    "temporal_sequences": 11,
+    "tracking_shuffled_objects_five_objects": 10,
+    "tracking_shuffled_objects_three_objects": 15,
+    "word_sorting": 1
+   },
+   "per_job_with_reread": {
+    "causal_judgement": 24,
+    "date_understanding": 16,
+    "dyck_languages": 1,
+    "formal_fallacies": 22,
+    "geometric_shapes": 7,
+    "hyperbaton": 23,
+    "logical_deduction_five_objects": 22,
+    "logical_deduction_three_objects": 16,
+    "movie_recommendation": 17,
+    "multistep_arithmetic_two": 27,
+    "navigate": 19,
+    "object_counting": 16,
+    "penguins_in_a_table": 17,
+    "reasoning_about_colored_objects": 19,
+    "salient_translation_error_detection": 7,
+    "snarks": 19,
+    "temporal_sequences": 11,
+    "tracking_shuffled_objects_five_objects": 10,
+    "tracking_shuffled_objects_three_objects": 15,
+    "word_sorting": 1
+   }
+  },
+  "t323": {
+   "name": "Qwen3-0.6B + the 20 Nov night T323 (bf16)",
+   "as_run": {
+    "right": 455,
+    "n": 800,
+    "pct": 56.88,
+    "wilson95": [
+     53.4,
+     60.3
+    ],
+    "cap_hits": 88,
+    "right_while_capped": 7,
+    "unread": 55,
+    "tokens_per_answer": 472.0
+   },
+   "with_reread": {
+    "right": 467,
+    "n": 800,
+    "pct": 58.38,
+    "wilson95": [
+     54.9,
+     61.7
+    ],
+    "cap_hits": 35,
+    "right_while_capped": 0,
+    "unread": 25,
+    "tokens_per_answer": 500.7
+   },
+   "per_job_as_run": {
+    "causal_judgement": 25,
+    "date_understanding": 18,
+    "dyck_languages": 7,
+    "formal_fallacies": 20,
+    "geometric_shapes": 16,
+    "hyperbaton": 27,
+    "logical_deduction_five_objects": 19,
+    "logical_deduction_three_objects": 31,
+    "movie_recommendation": 18,
+    "multistep_arithmetic_two": 37,
+    "navigate": 33,
+    "object_counting": 25,
+    "penguins_in_a_table": 27,
+    "reasoning_about_colored_objects": 25,
+    "salient_translation_error_detection": 22,
+    "snarks": 23,
+    "temporal_sequences": 29,
+    "tracking_shuffled_objects_five_objects": 30,
+    "tracking_shuffled_objects_three_objects": 23,
+    "word_sorting": 0
+   },
+   "per_job_with_reread": {
+    "causal_judgement": 25,
+    "date_understanding": 18,
+    "dyck_languages": 5,
+    "formal_fallacies": 23,
+    "geometric_shapes": 17,
+    "hyperbaton": 27,
+    "logical_deduction_five_objects": 26,
+    "logical_deduction_three_objects": 33,
+    "movie_recommendation": 18,
+    "multistep_arithmetic_two": 37,
+    "navigate": 33,
+    "object_counting": 25,
+    "penguins_in_a_table": 27,
+    "reasoning_about_colored_objects": 25,
+    "salient_translation_error_detection": 23,
+    "snarks": 23,
+    "temporal_sequences": 29,
+    "tracking_shuffled_objects_five_objects": 29,
+    "tracking_shuffled_objects_three_objects": 24,
+    "word_sorting": 0
+   }
+  },
+  "p17": {
+   "name": "Qwen3-1.7B (bf16)",
+   "as_run": {
+    "right": 461,
+    "n": 800,
+    "pct": 57.62,
+    "wilson95": [
+     54.2,
+     61.0
+    ],
+    "cap_hits": 48,
+    "right_while_capped": 7,
+    "unread": 43,
+    "tokens_per_answer": 446.6
+   },
+   "with_reread": {
+    "right": 471,
+    "n": 800,
+    "pct": 58.88,
+    "wilson95": [
+     55.4,
+     62.2
+    ],
+    "cap_hits": 17,
+    "right_while_capped": 3,
+    "unread": 15,
+    "tokens_per_answer": 461.6
+   },
+   "per_job_as_run": {
+    "causal_judgement": 22,
+    "date_understanding": 29,
+    "dyck_languages": 3,
+    "formal_fallacies": 25,
+    "geometric_shapes": 18,
+    "hyperbaton": 23,
+    "logical_deduction_five_objects": 29,
+    "logical_deduction_three_objects": 36,
+    "movie_recommendation": 17,
+    "multistep_arithmetic_two": 35,
+    "navigate": 33,
+    "object_counting": 20,
+    "penguins_in_a_table": 35,
+    "reasoning_about_colored_objects": 30,
+    "salient_translation_error_detection": 20,
+    "snarks": 18,
+    "temporal_sequences": 19,
+    "tracking_shuffled_objects_five_objects": 17,
+    "tracking_shuffled_objects_three_objects": 24,
+    "word_sorting": 8
+   },
+   "per_job_with_reread": {
+    "causal_judgement": 22,
+    "date_understanding": 29,
+    "dyck_languages": 3,
+    "formal_fallacies": 26,
+    "geometric_shapes": 21,
+    "hyperbaton": 26,
+    "logical_deduction_five_objects": 30,
+    "logical_deduction_three_objects": 35,
+    "movie_recommendation": 17,
+    "multistep_arithmetic_two": 35,
+    "navigate": 33,
+    "object_counting": 20,
+    "penguins_in_a_table": 35,
+    "reasoning_about_colored_objects": 30,
+    "salient_translation_error_detection": 20,
+    "snarks": 19,
+    "temporal_sequences": 19,
+    "tracking_shuffled_objects_five_objects": 19,
+    "tracking_shuffled_objects_three_objects": 24,
+    "word_sorting": 8
+   }
+  },
+  "p4_nf4": {
+   "name": "Qwen3-4B (4-bit NF4)",
+   "as_run": {
+    "right": 587,
+    "n": 800,
+    "pct": 73.38,
+    "wilson95": [
+     70.2,
+     76.3
+    ],
+    "cap_hits": 83,
+    "right_while_capped": 23,
+    "unread": 42,
+    "tokens_per_answer": 451.7
+   },
+   "with_reread": {
+    "right": 597,
+    "n": 800,
+    "pct": 74.62,
+    "wilson95": [
+     71.5,
+     77.5
+    ],
+    "cap_hits": 42,
+    "right_while_capped": 12,
+    "unread": 21,
+    "tokens_per_answer": 492.9
+   },
+   "per_job_as_run": {
+    "causal_judgement": 26,
+    "date_understanding": 31,
+    "dyck_languages": 1,
+    "formal_fallacies": 34,
+    "geometric_shapes": 19,
+    "hyperbaton": 33,
+    "logical_deduction_five_objects": 33,
+    "logical_deduction_three_objects": 39,
+    "movie_recommendation": 24,
+    "multistep_arithmetic_two": 38,
+    "navigate": 37,
+    "object_counting": 34,
+    "penguins_in_a_table": 38,
+    "reasoning_about_colored_objects": 39,
+    "salient_translation_error_detection": 27,
+    "snarks": 28,
+    "temporal_sequences": 34,
+    "tracking_shuffled_objects_five_objects": 31,
+    "tracking_shuffled_objects_three_objects": 34,
+    "word_sorting": 7
+   },
+   "per_job_with_reread": {
+    "causal_judgement": 26,
+    "date_understanding": 31,
+    "dyck_languages": 1,
+    "formal_fallacies": 35,
+    "geometric_shapes": 20,
+    "hyperbaton": 32,
+    "logical_deduction_five_objects": 37,
+    "logical_deduction_three_objects": 39,
+    "movie_recommendation": 24,
+    "multistep_arithmetic_two": 38,
+    "navigate": 37,
+    "object_counting": 34,
+    "penguins_in_a_table": 38,
+    "reasoning_about_colored_objects": 39,
+    "salient_translation_error_detection": 27,
+    "snarks": 28,
+    "temporal_sequences": 38,
+    "tracking_shuffled_objects_five_objects": 31,
+    "tracking_shuffled_objects_three_objects": 35,
+    "word_sorting": 7
+   }
+  },
+  "p8_nf4": {
+   "name": "Qwen3-8B (4-bit NF4)",
+   "as_run": {
+    "right": 633,
+    "n": 800,
+    "pct": 79.12,
+    "wilson95": [
+     76.2,
+     81.8
+    ],
+    "cap_hits": 39,
+    "right_while_capped": 7,
+    "unread": 21,
+    "tokens_per_answer": 419.1
+   },
+   "with_reread": {
+    "right": 644,
+    "n": 800,
+    "pct": 80.5,
+    "wilson95": [
+     77.6,
+     83.1
+    ],
+    "cap_hits": 17,
+    "right_while_capped": 3,
+    "unread": 10,
+    "tokens_per_answer": 435.8
+   },
+   "per_job_as_run": {
+    "causal_judgement": 27,
+    "date_understanding": 35,
+    "dyck_languages": 3,
+    "formal_fallacies": 37,
+    "geometric_shapes": 28,
+    "hyperbaton": 39,
+    "logical_deduction_five_objects": 37,
+    "logical_deduction_three_objects": 39,
+    "movie_recommendation": 24,
+    "multistep_arithmetic_two": 40,
+    "navigate": 40,
+    "object_counting": 36,
+    "penguins_in_a_table": 40,
+    "reasoning_about_colored_objects": 32,
+    "salient_translation_error_detection": 21,
+    "snarks": 30,
+    "temporal_sequences": 36,
+    "tracking_shuffled_objects_five_objects": 38,
+    "tracking_shuffled_objects_three_objects": 38,
+    "word_sorting": 13
+   },
+   "per_job_with_reread": {
+    "causal_judgement": 27,
+    "date_understanding": 35,
+    "dyck_languages": 7,
+    "formal_fallacies": 38,
+    "geometric_shapes": 28,
+    "hyperbaton": 39,
+    "logical_deduction_five_objects": 37,
+    "logical_deduction_three_objects": 39,
+    "movie_recommendation": 24,
+    "multistep_arithmetic_two": 40,
+    "navigate": 40,
+    "object_counting": 36,
+    "penguins_in_a_table": 40,
+    "reasoning_about_colored_objects": 35,
+    "salient_translation_error_detection": 21,
+    "snarks": 30,
+    "temporal_sequences": 39,
+    "tracking_shuffled_objects_five_objects": 38,
+    "tracking_shuffled_objects_three_objects": 38,
+    "word_sorting": 13
+   }
+  },
+  "tT323pc_s162": {
+   "name": "tT323pc_s162",
+   "as_run": {
+    "right": 443,
+    "n": 800,
+    "pct": 55.38,
+    "wilson95": [
+     51.9,
+     58.8
+    ],
+    "cap_hits": 57,
+    "right_while_capped": 2,
+    "unread": 35,
+    "tokens_per_answer": 447.7
+   },
+   "with_reread": {
+    "right": 459,
+    "n": 800,
+    "pct": 57.38,
+    "wilson95": [
+     53.9,
+     60.8
+    ],
+    "cap_hits": 20,
+    "right_while_capped": 1,
+    "unread": 15,
+    "tokens_per_answer": 466.6
+   },
+   "per_job_as_run": {
+    "causal_judgement": 21,
+    "date_understanding": 14,
+    "dyck_languages": 3,
+    "formal_fallacies": 23,
+    "geometric_shapes": 16,
+    "hyperbaton": 25,
+    "logical_deduction_five_objects": 18,
+    "logical_deduction_three_objects": 30,
+    "movie_recommendation": 18,
+    "multistep_arithmetic_two": 35,
+    "navigate": 32,
+    "object_counting": 21,
+    "penguins_in_a_table": 26,
+    "reasoning_about_colored_objects": 28,
+    "salient_translation_error_detection": 17,
+    "snarks": 26,
+    "temporal_sequences": 30,
+    "tracking_shuffled_objects_five_objects": 28,
+    "tracking_shuffled_objects_three_objects": 32,
+    "word_sorting": 0
+   },
+   "per_job_with_reread": {
+    "causal_judgement": 21,
+    "date_understanding": 15,
+    "dyck_languages": 5,
+    "formal_fallacies": 26,
+    "geometric_shapes": 19,
+    "hyperbaton": 25,
+    "logical_deduction_five_objects": 24,
+    "logical_deduction_three_objects": 30,
+    "movie_recommendation": 18,
+    "multistep_arithmetic_two": 35,
+    "navigate": 32,
+    "object_counting": 21,
+    "penguins_in_a_table": 26,
+    "reasoning_about_colored_objects": 28,
+    "salient_translation_error_detection": 17,
+    "snarks": 26,
+    "temporal_sequences": 31,
+    "tracking_shuffled_objects_five_objects": 28,
+    "tracking_shuffled_objects_three_objects": 32,
+    "word_sorting": 0
+   }
+  },
+  "tD2_s316": {
+   "name": "tD2_s316",
+   "as_run": {
+    "right": 479,
+    "n": 800,
+    "pct": 59.88,
+    "wilson95": [
+     56.4,
+     63.2
+    ],
+    "cap_hits": 59,
+    "right_while_capped": 1,
+    "unread": 31,
+    "tokens_per_answer": 408.1
+   },
+   "with_reread": {
+    "right": 489,
+    "n": 800,
+    "pct": 61.12,
+    "wilson95": [
+     57.7,
+     64.4
+    ],
+    "cap_hits": 28,
+    "right_while_capped": 1,
+    "unread": 16,
+    "tokens_per_answer": 433.8
+   },
+   "per_job_as_run": {
+    "causal_judgement": 21,
+    "date_understanding": 21,
+    "dyck_languages": 4,
+    "formal_fallacies": 27,
+    "geometric_shapes": 26,
+    "hyperbaton": 29,
+    "logical_deduction_five_objects": 25,
+    "logical_deduction_three_objects": 29,
+    "movie_recommendation": 26,
+    "multistep_arithmetic_two": 36,
+    "navigate": 33,
+    "object_counting": 18,
+    "penguins_in_a_table": 26,
+    "reasoning_about_colored_objects": 26,
+    "salient_translation_error_detection": 18,
+    "snarks": 14,
+    "temporal_sequences": 35,
+    "tracking_shuffled_objects_five_objects": 34,
+    "tracking_shuffled_objects_three_objects": 30,
+    "word_sorting": 1
+   },
+   "per_job_with_reread": {
+    "causal_judgement": 21,
+    "date_understanding": 21,
+    "dyck_languages": 5,
+    "formal_fallacies": 29,
+    "geometric_shapes": 26,
+    "hyperbaton": 29,
+    "logical_deduction_five_objects": 29,
+    "logical_deduction_three_objects": 30,
+    "movie_recommendation": 26,
+    "multistep_arithmetic_two": 36,
+    "navigate": 33,
+    "object_counting": 18,
+    "penguins_in_a_table": 26,
+    "reasoning_about_colored_objects": 26,
+    "salient_translation_error_detection": 19,
+    "snarks": 15,
+    "temporal_sequences": 35,
+    "tracking_shuffled_objects_five_objects": 34,
+    "tracking_shuffled_objects_three_objects": 30,
+    "word_sorting": 1
+   }
+  },
+  "tD2b_s316": {
+   "name": "tD2b_s316",
+   "as_run": {
+    "right": 462,
+    "n": 800,
+    "pct": 57.75,
+    "wilson95": [
+     54.3,
+     61.1
+    ],
+    "cap_hits": 94,
+    "right_while_capped": 4,
+    "unread": 48,
+    "tokens_per_answer": 455.8
+   },
+   "with_reread": {
+    "right": 485,
+    "n": 800,
+    "pct": 60.62,
+    "wilson95": [
+     57.2,
+     64.0
+    ],
+    "cap_hits": 47,
+    "right_while_capped": 1,
+    "unread": 27,
+    "tokens_per_answer": 498.3
+   },
+   "per_job_as_run": {
+    "causal_judgement": 20,
+    "date_understanding": 20,
+    "dyck_languages": 2,
+    "formal_fallacies": 23,
+    "geometric_shapes": 18,
+    "hyperbaton": 22,
+    "logical_deduction_five_objects": 22,
+    "logical_deduction_three_objects": 33,
+    "movie_recommendation": 18,
+    "multistep_arithmetic_two": 37,
+    "navigate": 31,
+    "object_counting": 21,
+    "penguins_in_a_table": 30,
+    "reasoning_about_colored_objects": 27,
+    "salient_translation_error_detection": 24,
+    "snarks": 19,
+    "temporal_sequences": 31,
+    "tracking_shuffled_objects_five_objects": 30,
+    "tracking_shuffled_objects_three_objects": 34,
+    "word_sorting": 0
+   },
+   "per_job_with_reread": {
+    "causal_judgement": 20,
+    "date_understanding": 22,
+    "dyck_languages": 3,
+    "formal_fallacies": 26,
+    "geometric_shapes": 21,
+    "hyperbaton": 25,
+    "logical_deduction_five_objects": 29,
+    "logical_deduction_three_objects": 33,
+    "movie_recommendation": 20,
+    "multistep_arithmetic_two": 37,
+    "navigate": 31,
+    "object_counting": 21,
+    "penguins_in_a_table": 30,
+    "reasoning_about_colored_objects": 28,
+    "salient_translation_error_detection": 23,
+    "snarks": 20,
+    "temporal_sequences": 33,
+    "tracking_shuffled_objects_five_objects": 29,
+    "tracking_shuffled_objects_three_objects": 34,
+    "word_sorting": 0
+   }
+  },
+  "tD3_s630": {
+   "name": "tD3_s630",
+   "as_run": {
+    "right": 505,
+    "n": 800,
+    "pct": 63.12,
+    "wilson95": [
+     59.7,
+     66.4
+    ],
+    "cap_hits": 94,
+    "right_while_capped": 7,
+    "unread": 50,
+    "tokens_per_answer": 429.0
+   },
+   "with_reread": {
+    "right": 517,
+    "n": 800,
+    "pct": 64.62,
+    "wilson95": [
+     61.2,
+     67.9
+    ],
+    "cap_hits": 54,
+    "right_while_capped": 2,
+    "unread": 35,
+    "tokens_per_answer": 471.3
+   },
+   "per_job_as_run": {
+    "causal_judgement": 23,
+    "date_understanding": 23,
+    "dyck_languages": 1,
+    "formal_fallacies": 27,
+    "geometric_shapes": 25,
+    "hyperbaton": 26,
+    "logical_deduction_five_objects": 20,
+    "logical_deduction_three_objects": 32,
+    "movie_recommendation": 23,
+    "multistep_arithmetic_two": 36,
+    "navigate": 35,
+    "object_counting": 27,
+    "penguins_in_a_table": 32,
+    "reasoning_about_colored_objects": 23,
+    "salient_translation_error_detection": 20,
+    "snarks": 24,
+    "temporal_sequences": 37,
+    "tracking_shuffled_objects_five_objects": 32,
+    "tracking_shuffled_objects_three_objects": 37,
+    "word_sorting": 2
+   },
+   "per_job_with_reread": {
+    "causal_judgement": 23,
+    "date_understanding": 25,
+    "dyck_languages": 3,
+    "formal_fallacies": 26,
+    "geometric_shapes": 25,
+    "hyperbaton": 26,
+    "logical_deduction_five_objects": 24,
+    "logical_deduction_three_objects": 32,
+    "movie_recommendation": 24,
+    "multistep_arithmetic_two": 36,
+    "navigate": 35,
+    "object_counting": 28,
+    "penguins_in_a_table": 32,
+    "reasoning_about_colored_objects": 26,
+    "salient_translation_error_detection": 19,
+    "snarks": 25,
+    "temporal_sequences": 37,
+    "tracking_shuffled_objects_five_objects": 32,
+    "tracking_shuffled_objects_three_objects": 37,
+    "word_sorting": 2
+   }
+  }
+ },
+ "reread": {
+  "p06": {
+   "cut_or_unread_at_1024": 17,
+   "reread_done": 17,
+   "complete": true,
+   "finished_at_2048": 8,
+   "still_cut_at_2048": 9,
+   "unread_at_2048": 1,
+   "right_at_2048": 1,
+   "right_before_among_them": 0
+  },
+  "t323": {
+   "cut_or_unread_at_1024": 88,
+   "reread_done": 88,
+   "complete": true,
+   "finished_at_2048": 53,
+   "still_cut_at_2048": 35,
+   "unread_at_2048": 25,
+   "right_at_2048": 19,
+   "right_before_among_them": 7
+  },
+  "p17": {
+   "cut_or_unread_at_1024": 63,
+   "reread_done": 63,
+   "complete": true,
+   "finished_at_2048": 46,
+   "still_cut_at_2048": 17,
+   "unread_at_2048": 15,
+   "right_at_2048": 17,
+   "right_before_among_them": 7
+  },
+  "p4_nf4": {
+   "cut_or_unread_at_1024": 83,
+   "reread_done": 83,
+   "complete": true,
+   "finished_at_2048": 41,
+   "still_cut_at_2048": 42,
+   "unread_at_2048": 21,
+   "right_at_2048": 33,
+   "right_before_among_them": 23
+  },
+  "p8_nf4": {
+   "cut_or_unread_at_1024": 41,
+   "reread_done": 41,
+   "complete": true,
+   "finished_at_2048": 24,
+   "still_cut_at_2048": 17,
+   "unread_at_2048": 10,
+   "right_at_2048": 18,
+   "right_before_among_them": 7
+  },
+  "tT323pc_s162": {
+   "cut_or_unread_at_1024": 57,
+   "reread_done": 57,
+   "complete": true,
+   "finished_at_2048": 37,
+   "still_cut_at_2048": 20,
+   "unread_at_2048": 15,
+   "right_at_2048": 18,
+   "right_before_among_them": 2
+  },
+  "tD2_s316": {
+   "cut_or_unread_at_1024": 62,
+   "reread_done": 62,
+   "complete": true,
+   "finished_at_2048": 34,
+   "still_cut_at_2048": 28,
+   "unread_at_2048": 16,
+   "right_at_2048": 11,
+   "right_before_among_them": 1
+  },
+  "tD2b_s316": {
+   "cut_or_unread_at_1024": 96,
+   "reread_done": 96,
+   "complete": true,
+   "finished_at_2048": 49,
+   "still_cut_at_2048": 47,
+   "unread_at_2048": 27,
+   "right_at_2048": 27,
+   "right_before_among_them": 4
+  },
+  "tD3_s630": {
+   "cut_or_unread_at_1024": 99,
+   "reread_done": 99,
+   "complete": true,
+   "finished_at_2048": 45,
+   "still_cut_at_2048": 54,
+   "unread_at_2048": 35,
+   "right_at_2048": 19,
+   "right_before_among_them": 7
+  }
+ },
+ "gaps": {
+  "as_run": {
+   "t323 minus p06": {
+    "points": 18.38,
+    "redraw95": [
+     14.38,
+     22.25
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "t323 minus p17": {
+    "points": -0.75,
+    "redraw95": [
+     -4.62,
+     3.12
+    ],
+    "parity_by_card": false,
+    "short_by": 0.75
+   },
+   "t323 minus p4_nf4": {
+    "points": -16.5,
+    "redraw95": [
+     -20.12,
+     -12.62
+    ],
+    "parity_by_card": false,
+    "short_by": 16.5
+   },
+   "t323 minus p8_nf4": {
+    "points": -22.25,
+    "redraw95": [
+     -25.75,
+     -18.75
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "tT323pc_s162 minus p06": {
+    "points": 16.88,
+    "redraw95": [
+     12.75,
+     21.0
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "tT323pc_s162 minus p17": {
+    "points": -2.25,
+    "redraw95": [
+     -6.25,
+     1.75
+    ],
+    "parity_by_card": false,
+    "short_by": 2.25
+   },
+   "tT323pc_s162 minus p4_nf4": {
+    "points": -18.0,
+    "redraw95": [
+     -21.75,
+     -14.25
+    ],
+    "parity_by_card": false,
+    "short_by": 18.0
+   },
+   "tT323pc_s162 minus p8_nf4": {
+    "points": -23.75,
+    "redraw95": [
+     -27.38,
+     -20.12
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "tD2_s316 minus p06": {
+    "points": 21.38,
+    "redraw95": [
+     17.5,
+     25.25
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "tD2_s316 minus p17": {
+    "points": 2.25,
+    "redraw95": [
+     -1.5,
+     6.0
+    ],
+    "parity_by_card": true,
+    "short_by": null
+   },
+   "tD2_s316 minus p4_nf4": {
+    "points": -13.5,
+    "redraw95": [
+     -17.25,
+     -9.62
+    ],
+    "parity_by_card": false,
+    "short_by": 13.5
+   },
+   "tD2_s316 minus p8_nf4": {
+    "points": -19.25,
+    "redraw95": [
+     -22.75,
+     -15.75
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "tD2b_s316 minus p06": {
+    "points": 19.25,
+    "redraw95": [
+     15.5,
+     23.0
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "tD2b_s316 minus p17": {
+    "points": 0.12,
+    "redraw95": [
+     -3.88,
+     4.0
+    ],
+    "parity_by_card": false,
+    "short_by": -0.12
+   },
+   "tD2b_s316 minus p4_nf4": {
+    "points": -15.62,
+    "redraw95": [
+     -19.38,
+     -12.12
+    ],
+    "parity_by_card": false,
+    "short_by": 15.62
+   },
+   "tD2b_s316 minus p8_nf4": {
+    "points": -21.38,
+    "redraw95": [
+     -25.0,
+     -17.88
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "tD3_s630 minus p06": {
+    "points": 24.62,
+    "redraw95": [
+     20.5,
+     28.62
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "tD3_s630 minus p17": {
+    "points": 5.5,
+    "redraw95": [
+     1.62,
+     9.38
+    ],
+    "parity_by_card": true,
+    "short_by": null
+   },
+   "tD3_s630 minus p4_nf4": {
+    "points": -10.25,
+    "redraw95": [
+     -13.75,
+     -6.75
+    ],
+    "parity_by_card": false,
+    "short_by": 10.25
+   },
+   "tD3_s630 minus p8_nf4": {
+    "points": -16.0,
+    "redraw95": [
+     -19.38,
+     -12.75
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   }
+  },
+  "with_reread": {
+   "t323 minus p06": {
+    "points": 19.75,
+    "redraw95": [
+     15.75,
+     23.62
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "t323 minus p17": {
+    "points": -0.5,
+    "redraw95": [
+     -4.62,
+     3.5
+    ],
+    "parity_by_card": false,
+    "short_by": 0.5
+   },
+   "t323 minus p4_nf4": {
+    "points": -16.25,
+    "redraw95": [
+     -19.88,
+     -12.5
+    ],
+    "parity_by_card": false,
+    "short_by": 16.25
+   },
+   "t323 minus p8_nf4": {
+    "points": -22.12,
+    "redraw95": [
+     -25.62,
+     -18.75
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "tT323pc_s162 minus p06": {
+    "points": 18.75,
+    "redraw95": [
+     14.88,
+     22.75
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "tT323pc_s162 minus p17": {
+    "points": -1.5,
+    "redraw95": [
+     -5.5,
+     2.5
+    ],
+    "parity_by_card": false,
+    "short_by": 1.5
+   },
+   "tT323pc_s162 minus p4_nf4": {
+    "points": -17.25,
+    "redraw95": [
+     -21.12,
+     -13.38
+    ],
+    "parity_by_card": false,
+    "short_by": 17.25
+   },
+   "tT323pc_s162 minus p8_nf4": {
+    "points": -23.12,
+    "redraw95": [
+     -26.75,
+     -19.62
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "tD2_s316 minus p06": {
+    "points": 22.5,
+    "redraw95": [
+     18.62,
+     26.38
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "tD2_s316 minus p17": {
+    "points": 2.25,
+    "redraw95": [
+     -1.62,
+     6.12
+    ],
+    "parity_by_card": true,
+    "short_by": null
+   },
+   "tD2_s316 minus p4_nf4": {
+    "points": -13.5,
+    "redraw95": [
+     -17.25,
+     -9.62
+    ],
+    "parity_by_card": false,
+    "short_by": 13.5
+   },
+   "tD2_s316 minus p8_nf4": {
+    "points": -19.38,
+    "redraw95": [
+     -22.75,
+     -15.88
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "tD2b_s316 minus p06": {
+    "points": 22.0,
+    "redraw95": [
+     18.25,
+     25.75
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "tD2b_s316 minus p17": {
+    "points": 1.75,
+    "redraw95": [
+     -2.25,
+     5.62
+    ],
+    "parity_by_card": true,
+    "short_by": null
+   },
+   "tD2b_s316 minus p4_nf4": {
+    "points": -14.0,
+    "redraw95": [
+     -17.62,
+     -10.38
+    ],
+    "parity_by_card": false,
+    "short_by": 14.0
+   },
+   "tD2b_s316 minus p8_nf4": {
+    "points": -19.88,
+    "redraw95": [
+     -23.38,
+     -16.38
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "tD3_s630 minus p06": {
+    "points": 26.0,
+    "redraw95": [
+     21.88,
+     30.0
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "tD3_s630 minus p17": {
+    "points": 5.75,
+    "redraw95": [
+     1.88,
+     9.62
+    ],
+    "parity_by_card": true,
+    "short_by": null
+   },
+   "tD3_s630 minus p4_nf4": {
+    "points": -10.0,
+    "redraw95": [
+     -13.5,
+     -6.5
+    ],
+    "parity_by_card": false,
+    "short_by": 10.0
+   },
+   "tD3_s630 minus p8_nf4": {
+    "points": -15.88,
+    "redraw95": [
+     -19.38,
+     -12.62
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   }
+  }
+ },
+ "dose_steps": {
+  "as_run": {
+   "tT323pc_s162 minus t323": {
+    "points": -1.5,
+    "redraw95": [
+     -5.25,
+     2.25
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "tD2_s316 minus t323": {
+    "points": 3.0,
+    "redraw95": [
+     -0.62,
+     6.62
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "tD2b_s316 minus t323": {
+    "points": 0.88,
+    "redraw95": [
+     -2.75,
+     4.5
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "tD3_s630 minus t323": {
+    "points": 6.25,
+    "redraw95": [
+     2.5,
+     10.0
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "tD2_s316 minus tT323pc_s162": {
+    "points": 4.5,
+    "redraw95": [
+     0.75,
+     8.12
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "tD2b_s316 minus tT323pc_s162": {
+    "points": 2.38,
+    "redraw95": [
+     -1.38,
+     6.0
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "tD3_s630 minus tT323pc_s162": {
+    "points": 7.75,
+    "redraw95": [
+     4.0,
+     11.38
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "tD2b_s316 minus tD2_s316": {
+    "points": -2.12,
+    "redraw95": [
+     -5.62,
+     1.38
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "tD3_s630 minus tD2_s316": {
+    "points": 3.25,
+    "redraw95": [
+     -0.38,
+     6.75
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "tD3_s630 minus tD2b_s316": {
+    "points": 5.38,
+    "redraw95": [
+     1.5,
+     9.12
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   }
+  },
+  "with_reread": {
+   "tT323pc_s162 minus t323": {
+    "points": -1.0,
+    "redraw95": [
+     -4.75,
+     2.75
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "tD2_s316 minus t323": {
+    "points": 2.75,
+    "redraw95": [
+     -0.75,
+     6.5
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "tD2b_s316 minus t323": {
+    "points": 2.25,
+    "redraw95": [
+     -1.25,
+     5.88
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "tD3_s630 minus t323": {
+    "points": 6.25,
+    "redraw95": [
+     2.5,
+     9.88
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "tD2_s316 minus tT323pc_s162": {
+    "points": 3.75,
+    "redraw95": [
+     0.0,
+     7.5
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "tD2b_s316 minus tT323pc_s162": {
+    "points": 3.25,
+    "redraw95": [
+     -0.62,
+     7.0
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "tD3_s630 minus tT323pc_s162": {
+    "points": 7.25,
+    "redraw95": [
+     3.38,
+     11.0
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "tD2b_s316 minus tD2_s316": {
+    "points": -0.5,
+    "redraw95": [
+     -4.0,
+     3.0
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "tD3_s630 minus tD2_s316": {
+    "points": 3.5,
+    "redraw95": [
+     -0.12,
+     6.88
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "tD3_s630 minus tD2b_s316": {
+    "points": 4.0,
+    "redraw95": [
+     0.25,
+     7.75
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   }
+  }
+ },
+ "gates": {
+  "tT323pc_s162": {
+   "right": 31,
+   "n": 40,
+   "worked": 40,
+   "cap_hits": 1,
+   "median_words": 221.5,
+   "taken": true,
+   "rule": "taken = right on at least 28 of 40 AND at least 30 of 40 answers of 20 words or more"
+  },
+  "tD2_s316": {
+   "right": 31,
+   "n": 40,
+   "worked": 40,
+   "cap_hits": 1,
+   "median_words": 213.0,
+   "taken": true,
+   "rule": "taken = right on at least 28 of 40 AND at least 30 of 40 answers of 20 words or more"
+  },
+  "tD2b_s316": {
+   "right": 29,
+   "n": 40,
+   "worked": 40,
+   "cap_hits": 2,
+   "median_words": 223.0,
+   "taken": true,
+   "rule": "taken = right on at least 28 of 40 AND at least 30 of 40 answers of 20 words or more"
+  },
+  "tD3_s630": {
+   "right": 31,
+   "n": 40,
+   "worked": 40,
+   "cap_hits": 3,
+   "median_words": 213.0,
+   "taken": true,
+   "rule": "taken = right on at least 28 of 40 AND at least 30 of 40 answers of 20 words or more"
+  }
+ },
+ "nights": {
+  "check_D2.json": {
+   "written": "2026-11-29 19:55:23 CET",
+   "arm": "D2",
+   "n": 631,
+   "longest": [
+    1258,
+    676
+   ],
+   "longest_id": "causal_judgement#51",
+   "over_maxlen": 0,
+   "over_ids": [],
+   "answer_tokens_one_pass": 236914
+  },
+  "check_D3.json": {
+   "written": "2026-11-30 07:43:51 CET",
+   "arm": "D3",
+   "n": 1259,
+   "longest": [
+    1258,
+    676
+   ],
+   "longest_id": "causal_judgement#51",
+   "over_maxlen": 0,
+   "over_ids": [],
+   "answer_tokens_one_pass": 470479
+  },
+  "check_T323.json": {
+   "written": "2026-11-29 15:58:36 CET",
+   "arm": "T323",
+   "n": 323,
+   "longest": [
+    1258,
+    676
+   ],
+   "longest_id": "causal_judgement#51",
+   "over_maxlen": 0,
+   "over_ids": [],
+   "answer_tokens_one_pass": 124922
+  },
+  "memgate_T323pc.json": {
+   "written": "2026-11-29 18:40:38 CET",
+   "arm": "T323pc",
+   "lessons": [
+    1258,
+    1133,
+    1131,
+    1123,
+    1103,
+    1094,
+    960,
+    954
+   ],
+   "micro": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2
+   ],
+   "loss": 0.4737,
+   "seconds": 15.8,
+   "cuda_peak_gib": 11.23,
+   "cuda_reserved_peak_gib": 15.08,
+   "fp32_precision": "none",
+   "allow_tf32": false
+  },
+  "night_D2_s316.json": {
+   "written": "2026-11-29 21:50:40 CET",
+   "arm": "D2",
+   "lessons": 631,
+   "steps": 316,
+   "batch": 8,
+   "lr": 0.0002,
+   "rank": 16,
+   "alpha": 32,
+   "maxlen": 1280,
+   "seed": 1120,
+   "passes": 4.01,
+   "answer_tokens_trained": 949431,
+   "machine": "home PC RTX 4060, CUDA, fp32",
+   "cuda_peak_gib": 11.5,
+   "step_seconds": 3028,
+   "loss_first_last": [
+    0.7263,
+    0.0871
+   ]
+  },
+  "night_D2b_s316.json": {
+   "written": "2026-11-30 01:50:22 CET",
+   "arm": "D2b",
+   "lessons": 631,
+   "steps": 316,
+   "batch": 8,
+   "lr": 0.0002,
+   "rank": 16,
+   "alpha": 32,
+   "maxlen": 1280,
+   "seed": 1121,
+   "passes": 4.01,
+   "answer_tokens_trained": 949497,
+   "machine": "home PC RTX 4060, CUDA, fp32",
+   "cuda_peak_gib": 11.72,
+   "step_seconds": 2996,
+   "loss_first_last": [
+    0.6918,
+    0.0569
+   ]
+  },
+  "night_D3_s630.json": {
+   "written": "2026-11-30 09:18:45 CET",
+   "arm": "D3",
+   "lessons": 1259,
+   "steps": 630,
+   "batch": 8,
+   "lr": 0.0002,
+   "rank": 16,
+   "alpha": 32,
+   "maxlen": 1280,
+   "seed": 1120,
+   "passes": 4.0,
+   "answer_tokens_trained": 1883490,
+   "machine": "home PC RTX 4060, CUDA, fp32",
+   "cuda_peak_gib": 11.96,
+   "step_seconds": 5664,
+   "loss_first_last": [
+    0.4632,
+    0.0889
+   ]
+  },
+  "night_T323pc_s162.json": {
+   "written": "2026-11-29 20:22:16 CET",
+   "arm": "T323pc",
+   "lessons": 323,
+   "steps": 162,
+   "batch": 8,
+   "lr": 0.0002,
+   "rank": 16,
+   "alpha": 32,
+   "maxlen": 1280,
+   "seed": 1120,
+   "passes": 4.01,
+   "answer_tokens_trained": 501342,
+   "machine": "home PC RTX 4060, CUDA, fp32",
+   "cuda_peak_gib": 11.32,
+   "step_seconds": 1602,
+   "loss_first_last": [
+    0.5308,
+    0.0701
+   ]
+  },
+  "step1_T323pc_s162.json": {
+   "written": "2026-11-29 18:40:55 CET",
+   "arm": "T323pc",
+   "steps": 162,
+   "step1_lessons": [
+    280,
+    261,
+    144,
+    287,
+    241,
+    209,
+    235,
+    271
+   ],
+   "step1_loss": 0.5308,
+   "step1_loss_raw": 0.5308181568980217,
+   "seconds": 9.9,
+   "cuda_peak_gib": 10.43
+  }
+ },
+ "stop": {
+  "parity_with_p17": {
+   "t323 minus p17": false,
+   "tT323pc_s162 minus p17": false,
+   "tD2_s316 minus p17": true,
+   "tD2b_s316 minus p17": true,
+   "tD3_s630 minus p17": true
+  },
+  "parity_with_p4_nf4": {
+   "t323 minus p4_nf4": false,
+   "tT323pc_s162 minus p4_nf4": false,
+   "tD2_s316 minus p4_nf4": false,
+   "tD2b_s316 minus p4_nf4": false,
+   "tD3_s630 minus p4_nf4": false
+  },
+  "stall_by_card": false,
+  "C7_dose3_second_draw": {
+   "a_parity_with_4B": false,
+   "b_gap_to_4B_closes_by_5": false,
+   "c_dose3_step_under_2": false,
+   "run_D3b": false
+  }
+ },
+ "noise": {
+  "t323: held vs shuffled batches (800, as run)": {
+   "n": 800,
+   "line": 55.12,
+   "reference": 56.88,
+   "diff": -1.75,
+   "same_answer": 572,
+   "same_right_wrong": 674,
+   "passed": true
+  },
+  "tD2_s316: held vs shuffled batches (800, as run)": {
+   "n": 800,
+   "line": 60.5,
+   "reference": 59.88,
+   "diff": 0.62,
+   "same_answer": 609,
+   "same_right_wrong": 683,
+   "passed": true
+  }
+ },
+ "curve": {
+  "as_run": [
+   {
+    "lessons": 323,
+    "draws": [
+     "tT323pc_s162"
+    ],
+    "right_mean": 443.0,
+    "pct": 55.38,
+    "minus p17": {
+     "points": -2.25,
+     "redraw95": [
+      -6.25,
+      1.75
+     ],
+     "parity_by_card": false,
+     "short_by": 2.25
+    },
+    "minus p4_nf4": {
+     "points": -18.0,
+     "redraw95": [
+      -21.75,
+      -14.25
+     ],
+     "parity_by_card": false,
+     "short_by": 18.0
+    }
+   },
+   {
+    "lessons": 631,
+    "draws": [
+     "tD2_s316",
+     "tD2b_s316"
+    ],
+    "right_mean": 470.5,
+    "pct": 58.81,
+    "minus p17": {
+     "points": 1.19,
+     "redraw95": [
+      -2.25,
+      4.5
+     ],
+     "parity_by_card": true,
+     "short_by": null
+    },
+    "minus p4_nf4": {
+     "points": -14.56,
+     "redraw95": [
+      -17.81,
+      -11.25
+     ],
+     "parity_by_card": false,
+     "short_by": 14.56
+    },
+    "step_from_previous": {
+     "points": 3.44,
+     "redraw95": [
+      0.12,
+      6.75
+     ],
+     "parity_by_card": null,
+     "short_by": null
+    }
+   },
+   {
+    "lessons": 1259,
+    "draws": [
+     "tD3_s630"
+    ],
+    "right_mean": 505.0,
+    "pct": 63.12,
+    "minus p17": {
+     "points": 5.5,
+     "redraw95": [
+      1.62,
+      9.38
+     ],
+     "parity_by_card": true,
+     "short_by": null
+    },
+    "minus p4_nf4": {
+     "points": -10.25,
+     "redraw95": [
+      -13.75,
+      -6.75
+     ],
+     "parity_by_card": false,
+     "short_by": 10.25
+    },
+    "step_from_previous": {
+     "points": 4.31,
+     "redraw95": [
+      1.0,
+      7.44
+     ],
+     "parity_by_card": null,
+     "short_by": null
+    }
+   }
+  ],
+  "with_reread": [
+   {
+    "lessons": 323,
+    "draws": [
+     "tT323pc_s162"
+    ],
+    "right_mean": 459.0,
+    "pct": 57.38,
+    "minus p17": {
+     "points": -1.5,
+     "redraw95": [
+      -5.5,
+      2.5
+     ],
+     "parity_by_card": false,
+     "short_by": 1.5
+    },
+    "minus p4_nf4": {
+     "points": -17.25,
+     "redraw95": [
+      -21.12,
+      -13.38
+     ],
+     "parity_by_card": false,
+     "short_by": 17.25
+    }
+   },
+   {
+    "lessons": 631,
+    "draws": [
+     "tD2_s316",
+     "tD2b_s316"
+    ],
+    "right_mean": 487.0,
+    "pct": 60.88,
+    "minus p17": {
+     "points": 2.0,
+     "redraw95": [
+      -1.5,
+      5.5
+     ],
+     "parity_by_card": true,
+     "short_by": null
+    },
+    "minus p4_nf4": {
+     "points": -13.75,
+     "redraw95": [
+      -16.88,
+      -10.5
+     ],
+     "parity_by_card": false,
+     "short_by": 13.75
+    },
+    "step_from_previous": {
+     "points": 3.5,
+     "redraw95": [
+      0.12,
+      6.81
+     ],
+     "parity_by_card": null,
+     "short_by": null
+    }
+   },
+   {
+    "lessons": 1259,
+    "draws": [
+     "tD3_s630"
+    ],
+    "right_mean": 517.0,
+    "pct": 64.62,
+    "minus p17": {
+     "points": 5.75,
+     "redraw95": [
+      1.88,
+      9.62
+     ],
+     "parity_by_card": true,
+     "short_by": null
+    },
+    "minus p4_nf4": {
+     "points": -10.0,
+     "redraw95": [
+      -13.5,
+      -6.5
+     ],
+     "parity_by_card": false,
+     "short_by": 10.0
+    },
+    "step_from_previous": {
+     "points": 3.75,
+     "redraw95": [
+      0.5,
+      6.94
+     ],
+     "parity_by_card": null,
+     "short_by": null
+    }
+   }
+  ]
+ },
+ "spread": {
+  "as_run: tT323pc_s162 minus t323": {
+   "points": -1.5,
+   "redraw95": [
+    -5.25,
+    2.25
+   ],
+   "parity_by_card": null,
+   "short_by": null
+  },
+  "with_reread: tT323pc_s162 minus t323": {
+   "points": -1.0,
+   "redraw95": [
+    -4.75,
+    2.75
+   ],
+   "parity_by_card": null,
+   "short_by": null
+  },
+  "as_run: tD2b_s316 minus tD2_s316": {
+   "points": -2.12,
+   "redraw95": [
+    -5.62,
+    1.38
+   ],
+   "parity_by_card": null,
+   "short_by": null
+  },
+  "with_reread: tD2b_s316 minus tD2_s316": {
+   "points": -0.5,
+   "redraw95": [
+    -4.0,
+    3.0
+   ],
+   "parity_by_card": null,
+   "short_by": null
+  }
+ }
+}

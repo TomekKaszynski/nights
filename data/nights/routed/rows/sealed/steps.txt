@@ -1,0 +1,4 @@
+habit fresh fresh_habit
+plain fresh fresh_plain320 --fams causal_judgement,date_understanding,dyck_languages,geometric_shapes,hyperbaton,logical_deduction_three_objects,movie_recommendation,multistep_arithmetic_two,navigate,object_counting,reasoning_about_colored_objects,salient_translation_error_detection,snarks,tracking_shuffled_objects_three_objects
+plain fresh fresh_plain640 --cap 640 --chunk 32 --fams formal_fallacies,logical_deduction_five_objects,temporal_sequences,tracking_shuffled_objects_five_objects,tracking_shuffled_objects_seven_objects
+plain fresh fresh_plain1280 --cap 1280 --chunk 16 --fams word_sorting,logical_deduction_seven_objects

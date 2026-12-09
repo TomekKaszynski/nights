@@ -1,0 +1,553 @@
+{"id": "logical_deduction_five_objects#67", "adapter": "alone_d1.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "logical_deduction_five_objects#184", "adapter": "alone_d1.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": false}
+{"id": "logical_deduction_five_objects#133", "adapter": "alone_d1.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "logical_deduction_five_objects#8", "adapter": "alone_d1.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "logical_deduction_five_objects#166", "adapter": "alone_d1.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "logical_deduction_five_objects#52", "adapter": "alone_d1.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": true}
+{"id": "logical_deduction_five_objects#202", "adapter": "alone_d1.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": false}
+{"id": "logical_deduction_five_objects#98", "adapter": "alone_d1.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": false}
+{"id": "logical_deduction_five_objects#2", "adapter": "alone_d1.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": false}
+{"id": "logical_deduction_five_objects#221", "adapter": "alone_d1.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": false}
+{"id": "logical_deduction_five_objects#16", "adapter": "alone_d1.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "logical_deduction_five_objects#30", "adapter": "alone_d1.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "logical_deduction_five_objects#159", "adapter": "alone_d1.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": true}
+{"id": "logical_deduction_five_objects#186", "adapter": "alone_d1.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": false}
+{"id": "logical_deduction_five_objects#18", "adapter": "alone_d1.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "logical_deduction_five_objects#127", "adapter": "alone_d1.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": true}
+{"id": "logical_deduction_five_objects#238", "adapter": "alone_d1.pt", "out": "(S)", "ntok": 2, "cap": false, "pred": null, "right": false}
+{"id": "logical_deduction_five_objects#82", "adapter": "alone_d1.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": false}
+{"id": "logical_deduction_five_objects#217", "adapter": "alone_d1.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": true}
+{"id": "logical_deduction_five_objects#153", "adapter": "alone_d1.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": false}
+{"id": "logical_deduction_five_objects#43", "adapter": "alone_d1.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": false}
+{"id": "logical_deduction_five_objects#245", "adapter": "alone_d1.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": true}
+{"id": "logical_deduction_five_objects#208", "adapter": "alone_d1.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": true}
+{"id": "logical_deduction_five_objects#128", "adapter": "alone_d1.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "logical_deduction_five_objects#216", "adapter": "alone_d1.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": true}
+{"id": "logical_deduction_five_objects#218", "adapter": "alone_d1.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": false}
+{"id": "logical_deduction_five_objects#25", "adapter": "alone_d1.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "logical_deduction_five_objects#136", "adapter": "alone_d1.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": true}
+{"id": "logical_deduction_five_objects#33", "adapter": "alone_d1.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": false}
+{"id": "logical_deduction_five_objects#87", "adapter": "alone_d1.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": true}
+{"id": "multistep_arithmetic_two#93", "adapter": "alone_d1.pt", "out": "-26", "ntok": 3, "cap": false, "pred": "-26", "right": false}
+{"id": "multistep_arithmetic_two#147", "adapter": "alone_d1.pt", "out": "So the answer is -99", "ntok": 7, "cap": false, "pred": "-99", "right": false}
+{"id": "multistep_arithmetic_two#229", "adapter": "alone_d1.pt", "out": "-40", "ntok": 3, "cap": false, "pred": "-40", "right": false}
+{"id": "multistep_arithmetic_two#32", "adapter": "alone_d1.pt", "out": "So the answer is 34", "ntok": 7, "cap": false, "pred": "34", "right": false}
+{"id": "multistep_arithmetic_two#236", "adapter": "alone_d1.pt", "out": "57", "ntok": 2, "cap": false, "pred": "57", "right": false}
+{"id": "multistep_arithmetic_two#45", "adapter": "alone_d1.pt", "out": "-5", "ntok": 2, "cap": false, "pred": "-5", "right": false}
+{"id": "multistep_arithmetic_two#101", "adapter": "alone_d1.pt", "out": "-2140", "ntok": 5, "cap": false, "pred": "-2140", "right": false}
+{"id": "multistep_arithmetic_two#89", "adapter": "alone_d1.pt", "out": "-160", "ntok": 4, "cap": false, "pred": "-160", "right": false}
+{"id": "multistep_arithmetic_two#26", "adapter": "alone_d1.pt", "out": "-4", "ntok": 2, "cap": false, "pred": "-4", "right": false}
+{"id": "multistep_arithmetic_two#234", "adapter": "alone_d1.pt", "out": "-346", "ntok": 4, "cap": false, "pred": "-346", "right": false}
+{"id": "multistep_arithmetic_two#29", "adapter": "alone_d1.pt", "out": "-26", "ntok": 3, "cap": false, "pred": "-26", "right": false}
+{"id": "multistep_arithmetic_two#110", "adapter": "alone_d1.pt", "out": "-5", "ntok": 2, "cap": false, "pred": "-5", "right": false}
+{"id": "multistep_arithmetic_two#129", "adapter": "alone_d1.pt", "out": "So the answer is 56", "ntok": 7, "cap": false, "pred": "56", "right": false}
+{"id": "multistep_arithmetic_two#126", "adapter": "alone_d1.pt", "out": "-17", "ntok": 3, "cap": false, "pred": "-17", "right": false}
+{"id": "multistep_arithmetic_two#143", "adapter": "alone_d1.pt", "out": "So the answer is 16", "ntok": 7, "cap": false, "pred": "16", "right": false}
+{"id": "multistep_arithmetic_two#6", "adapter": "alone_d1.pt", "out": "-5", "ntok": 2, "cap": false, "pred": "-5", "right": false}
+{"id": "multistep_arithmetic_two#180", "adapter": "alone_d1.pt", "out": "-162", "ntok": 4, "cap": false, "pred": "-162", "right": false}
+{"id": "multistep_arithmetic_two#228", "adapter": "alone_d1.pt", "out": "262", "ntok": 3, "cap": false, "pred": "262", "right": false}
+{"id": "multistep_arithmetic_two#47", "adapter": "alone_d1.pt", "out": "So the answer is -169", "ntok": 8, "cap": false, "pred": "-169", "right": false}
+{"id": "multistep_arithmetic_two#61", "adapter": "alone_d1.pt", "out": "So the answer is 5", "ntok": 6, "cap": false, "pred": "5", "right": false}
+{"id": "multistep_arithmetic_two#88", "adapter": "alone_d1.pt", "out": "-37", "ntok": 3, "cap": false, "pred": "-37", "right": false}
+{"id": "multistep_arithmetic_two#153", "adapter": "alone_d1.pt", "out": "-8840", "ntok": 5, "cap": false, "pred": "-8840", "right": false}
+{"id": "multistep_arithmetic_two#74", "adapter": "alone_d1.pt", "out": "So the answer is 26", "ntok": 7, "cap": false, "pred": "26", "right": false}
+{"id": "multistep_arithmetic_two#100", "adapter": "alone_d1.pt", "out": "3", "ntok": 1, "cap": false, "pred": "3", "right": false}
+{"id": "multistep_arithmetic_two#42", "adapter": "alone_d1.pt", "out": "-48", "ntok": 3, "cap": false, "pred": "-48", "right": false}
+{"id": "multistep_arithmetic_two#212", "adapter": "alone_d1.pt", "out": "-57", "ntok": 3, "cap": false, "pred": "-57", "right": false}
+{"id": "multistep_arithmetic_two#159", "adapter": "alone_d1.pt", "out": "34", "ntok": 2, "cap": false, "pred": "34", "right": false}
+{"id": "multistep_arithmetic_two#193", "adapter": "alone_d1.pt", "out": "So the answer is 1608", "ntok": 9, "cap": false, "pred": "1608", "right": false}
+{"id": "multistep_arithmetic_two#246", "adapter": "alone_d1.pt", "out": "-214", "ntok": 4, "cap": false, "pred": "-214", "right": false}
+{"id": "multistep_arithmetic_two#53", "adapter": "alone_d1.pt", "out": "So the answer is 17", "ntok": 7, "cap": false, "pred": "17", "right": false}
+{"id": "geometric_shapes#233", "adapter": "alone_d10.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": true}
+{"id": "geometric_shapes#246", "adapter": "alone_d10.pt", "out": "(I)", "ntok": 2, "cap": false, "pred": "(I)", "right": true}
+{"id": "geometric_shapes#64", "adapter": "alone_d10.pt", "out": "(J)", "ntok": 2, "cap": false, "pred": "(J)", "right": true}
+{"id": "geometric_shapes#224", "adapter": "alone_d10.pt", "out": "(K)", "ntok": 2, "cap": false, "pred": "(K)", "right": true}
+{"id": "geometric_shapes#48", "adapter": "alone_d10.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "geometric_shapes#106", "adapter": "alone_d10.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "geometric_shapes#108", "adapter": "alone_d10.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "geometric_shapes#111", "adapter": "alone_d10.pt", "out": "(K)", "ntok": 2, "cap": false, "pred": "(K)", "right": true}
+{"id": "geometric_shapes#232", "adapter": "alone_d10.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": true}
+{"id": "geometric_shapes#181", "adapter": "alone_d10.pt", "out": "(K)", "ntok": 2, "cap": false, "pred": "(K)", "right": true}
+{"id": "geometric_shapes#62", "adapter": "alone_d10.pt", "out": "(I)", "ntok": 2, "cap": false, "pred": "(I)", "right": true}
+{"id": "geometric_shapes#7", "adapter": "alone_d10.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": true}
+{"id": "geometric_shapes#29", "adapter": "alone_d10.pt", "out": "(K)", "ntok": 2, "cap": false, "pred": "(K)", "right": true}
+{"id": "geometric_shapes#114", "adapter": "alone_d10.pt", "out": "(I)", "ntok": 2, "cap": false, "pred": "(I)", "right": true}
+{"id": "geometric_shapes#226", "adapter": "alone_d10.pt", "out": "(K)", "ntok": 2, "cap": false, "pred": "(K)", "right": true}
+{"id": "geometric_shapes#177", "adapter": "alone_d10.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "geometric_shapes#74", "adapter": "alone_d10.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": true}
+{"id": "geometric_shapes#142", "adapter": "alone_d10.pt", "out": "(K)", "ntok": 2, "cap": false, "pred": "(K)", "right": true}
+{"id": "geometric_shapes#169", "adapter": "alone_d10.pt", "out": "(I)", "ntok": 2, "cap": false, "pred": "(I)", "right": true}
+{"id": "geometric_shapes#132", "adapter": "alone_d10.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": true}
+{"id": "geometric_shapes#192", "adapter": "alone_d10.pt", "out": "(G)", "ntok": 2, "cap": false, "pred": "(G)", "right": false}
+{"id": "geometric_shapes#223", "adapter": "alone_d10.pt", "out": "(K)", "ntok": 2, "cap": false, "pred": "(K)", "right": true}
+{"id": "geometric_shapes#34", "adapter": "alone_d10.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": true}
+{"id": "geometric_shapes#88", "adapter": "alone_d10.pt", "out": "(F)", "ntok": 2, "cap": false, "pred": "(F)", "right": true}
+{"id": "geometric_shapes#160", "adapter": "alone_d10.pt", "out": "(I)", "ntok": 2, "cap": false, "pred": "(I)", "right": false}
+{"id": "geometric_shapes#22", "adapter": "alone_d10.pt", "out": "(G)", "ntok": 2, "cap": false, "pred": "(G)", "right": true}
+{"id": "geometric_shapes#217", "adapter": "alone_d10.pt", "out": "(G)", "ntok": 2, "cap": false, "pred": "(G)", "right": true}
+{"id": "geometric_shapes#225", "adapter": "alone_d10.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": true}
+{"id": "geometric_shapes#80", "adapter": "alone_d10.pt", "out": "(K)", "ntok": 2, "cap": false, "pred": "(K)", "right": true}
+{"id": "geometric_shapes#184", "adapter": "alone_d10.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": true}
+{"id": "movie_recommendation#74", "adapter": "alone_d10.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "movie_recommendation#31", "adapter": "alone_d10.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": true}
+{"id": "movie_recommendation#43", "adapter": "alone_d10.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "movie_recommendation#145", "adapter": "alone_d10.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": true}
+{"id": "movie_recommendation#29", "adapter": "alone_d10.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": true}
+{"id": "movie_recommendation#208", "adapter": "alone_d10.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "movie_recommendation#110", "adapter": "alone_d10.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "movie_recommendation#46", "adapter": "alone_d10.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "movie_recommendation#244", "adapter": "alone_d10.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "movie_recommendation#233", "adapter": "alone_d10.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": true}
+{"id": "movie_recommendation#113", "adapter": "alone_d10.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "movie_recommendation#230", "adapter": "alone_d10.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "movie_recommendation#199", "adapter": "alone_d10.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "movie_recommendation#30", "adapter": "alone_d10.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": true}
+{"id": "movie_recommendation#67", "adapter": "alone_d10.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "movie_recommendation#148", "adapter": "alone_d10.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "movie_recommendation#75", "adapter": "alone_d10.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "movie_recommendation#8", "adapter": "alone_d10.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": true}
+{"id": "movie_recommendation#177", "adapter": "alone_d10.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "movie_recommendation#23", "adapter": "alone_d10.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "movie_recommendation#181", "adapter": "alone_d10.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "movie_recommendation#89", "adapter": "alone_d10.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "movie_recommendation#160", "adapter": "alone_d10.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "movie_recommendation#56", "adapter": "alone_d10.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": true}
+{"id": "movie_recommendation#10", "adapter": "alone_d10.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": false}
+{"id": "movie_recommendation#164", "adapter": "alone_d10.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "movie_recommendation#50", "adapter": "alone_d10.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "movie_recommendation#136", "adapter": "alone_d10.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "movie_recommendation#223", "adapter": "alone_d10.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "movie_recommendation#195", "adapter": "alone_d10.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "formal_fallacies#21", "adapter": "alone_d2.pt", "out": "valid", "ntok": 1, "cap": false, "pred": "valid", "right": false}
+{"id": "formal_fallacies#41", "adapter": "alone_d2.pt", "out": "valid", "ntok": 1, "cap": false, "pred": "valid", "right": true}
+{"id": "formal_fallacies#160", "adapter": "alone_d2.pt", "out": "valid", "ntok": 1, "cap": false, "pred": "valid", "right": false}
+{"id": "formal_fallacies#105", "adapter": "alone_d2.pt", "out": "valid", "ntok": 1, "cap": false, "pred": "valid", "right": true}
+{"id": "formal_fallacies#8", "adapter": "alone_d2.pt", "out": "invalid", "ntok": 1, "cap": false, "pred": "invalid", "right": false}
+{"id": "formal_fallacies#249", "adapter": "alone_d2.pt", "out": "valid", "ntok": 1, "cap": false, "pred": "valid", "right": true}
+{"id": "formal_fallacies#217", "adapter": "alone_d2.pt", "out": "valid", "ntok": 1, "cap": false, "pred": "valid", "right": true}
+{"id": "formal_fallacies#242", "adapter": "alone_d2.pt", "out": "invalid", "ntok": 1, "cap": false, "pred": "invalid", "right": true}
+{"id": "formal_fallacies#139", "adapter": "alone_d2.pt", "out": "valid", "ntok": 1, "cap": false, "pred": "valid", "right": false}
+{"id": "formal_fallacies#141", "adapter": "alone_d2.pt", "out": "valid", "ntok": 1, "cap": false, "pred": "valid", "right": false}
+{"id": "formal_fallacies#120", "adapter": "alone_d2.pt", "out": "valid", "ntok": 1, "cap": false, "pred": "valid", "right": true}
+{"id": "formal_fallacies#53", "adapter": "alone_d2.pt", "out": "valid", "ntok": 1, "cap": false, "pred": "valid", "right": true}
+{"id": "formal_fallacies#136", "adapter": "alone_d2.pt", "out": "Some cousin of Leslie is not a sister of Doreen. So the answer is valid", "ntok": 18, "cap": false, "pred": "valid", "right": false}
+{"id": "formal_fallacies#50", "adapter": "alone_d2.pt", "out": "valid", "ntok": 1, "cap": false, "pred": "valid", "right": false}
+{"id": "formal_fallacies#220", "adapter": "alone_d2.pt", "out": "valid", "ntok": 1, "cap": false, "pred": "valid", "right": true}
+{"id": "formal_fallacies#211", "adapter": "alone_d2.pt", "out": "valid", "ntok": 1, "cap": false, "pred": "valid", "right": false}
+{"id": "formal_fallacies#127", "adapter": "alone_d2.pt", "out": "valid", "ntok": 1, "cap": false, "pred": "valid", "right": true}
+{"id": "formal_fallacies#107", "adapter": "alone_d2.pt", "out": "valid", "ntok": 1, "cap": false, "pred": "valid", "right": true}
+{"id": "formal_fallacies#237", "adapter": "alone_d2.pt", "out": "valid", "ntok": 1, "cap": false, "pred": "valid", "right": true}
+{"id": "formal_fallacies#188", "adapter": "alone_d2.pt", "out": "invalid", "ntok": 1, "cap": false, "pred": "invalid", "right": true}
+{"id": "formal_fallacies#27", "adapter": "alone_d2.pt", "out": "valid", "ntok": 1, "cap": false, "pred": "valid", "right": false}
+{"id": "formal_fallacies#239", "adapter": "alone_d2.pt", "out": "invalid", "ntok": 1, "cap": false, "pred": "invalid", "right": true}
+{"id": "formal_fallacies#92", "adapter": "alone_d2.pt", "out": "valid", "ntok": 1, "cap": false, "pred": "valid", "right": true}
+{"id": "formal_fallacies#4", "adapter": "alone_d2.pt", "out": "valid", "ntok": 1, "cap": false, "pred": "valid", "right": false}
+{"id": "formal_fallacies#197", "adapter": "alone_d2.pt", "out": "valid", "ntok": 1, "cap": false, "pred": "valid", "right": true}
+{"id": "formal_fallacies#101", "adapter": "alone_d2.pt", "out": "valid", "ntok": 1, "cap": false, "pred": "valid", "right": false}
+{"id": "formal_fallacies#63", "adapter": "alone_d2.pt", "out": "invalid", "ntok": 1, "cap": false, "pred": "invalid", "right": true}
+{"id": "formal_fallacies#6", "adapter": "alone_d2.pt", "out": "valid", "ntok": 1, "cap": false, "pred": "valid", "right": false}
+{"id": "formal_fallacies#10", "adapter": "alone_d2.pt", "out": "invalid", "ntok": 1, "cap": false, "pred": "invalid", "right": false}
+{"id": "formal_fallacies#36", "adapter": "alone_d2.pt", "out": "invalid", "ntok": 1, "cap": false, "pred": "invalid", "right": true}
+{"id": "word_sorting#40", "adapter": "alone_d2.pt", "out": "clayton co earthy hello inmate phonetic parentage nimbus announce sudan sharon skinny watson\n\nSo the answer is inmate co earthy hello phonetic parentage nimbus announce sudan sharon clayton watson", "ntok": 47, "cap": false, "pred": "inmate co earthy hello phonetic parentage nimbus announce sudan sharon clayton watson", "right": false}
+{"id": "word_sorting#163", "adapter": "alone_d2.pt", "out": "benjamin boon chapati kenney okinawa bedtime bottle", "ntok": 12, "cap": false, "pred": "boon chapati kenney okinawa bedtime bottle", "right": false}
+{"id": "word_sorting#221", "adapter": "alone_d2.pt", "out": "butch cone inanimate airlift homeowner logrophrese maladapt micron profuse robertson souvenir sammy incurring uganda wilcox lumber So the answer is logrophrese incurring butch cone homeowner maladapt inanimate airlift logrophrese uganda homeowner incurring robertson souvenir sammy", "ntok": 65, "cap": false, "pred": "incurring butch cone homeowner maladapt inanimate airlift uganda homeowner incurring robertson souvenir sammy", "right": false}
+{"id": "word_sorting#119", "adapter": "alone_d2.pt", "out": "allegoric allegoric collate companion collate gloriana euphony mast milord prolix rendezvous loge lollipop salle schnabel So the answer is salle", "ntok": 34, "cap": false, "pred": "salle", "right": false}
+{"id": "word_sorting#7", "adapter": "alone_d2.pt", "out": "euclidean invite fight luxurious scene citrus cloudy majestic thrifty stonehenge surge hobby winsome So the answer is yes", "ntok": 23, "cap": false, "pred": "euclidean invite fight scene citrus cloudy majestic thrifty stonehenge surge hobby winsome", "right": false}
+{"id": "word_sorting#51", "adapter": "alone_d2.pt", "out": "alphabet birmingham cantonese educate entourage fashion retrofit philology marimba mechanic so the answer is", "ntok": 21, "cap": false, "pred": "alphabet birmingham cantonese educate entourage fashion retrofit philology marimba mechanic", "right": false}
+{"id": "word_sorting#209", "adapter": "alone_d2.pt", "out": "altercate cornerstone foraminifera dusenberg gossamer jive courtroom insist raft sal sophocles sal promulgate wrongdoer raft sal syllabus so the answer is", "ntok": 36, "cap": false, "pred": "altercate cornerstone foraminifera dusenberg gossamer jive courtroom insist raft sal sophocles sal promulgate wrongdoer raft sal syllabus", "right": false}
+{"id": "word_sorting#224", "adapter": "alone_d2.pt", "out": "accrue biplane Canada constructor germinal insubstantial laramie lettuce malleable peloponnese nutrient dobbin breezy archipelago conspiracy thigh hamburger So the answer is Canada constructor laramie breezy archipelago Canada constructor laramie", "ntok": 54, "cap": false, "pred": "canada constructor laramie breezy archipelago canada constructor laramie", "right": false}
+{"id": "word_sorting#27", "adapter": "alone_d2.pt", "out": "dateline jill household langmuir pipette So the answer is langmuir jill pipette household dateline", "ntok": 24, "cap": false, "pred": "langmuir jill pipette household dateline", "right": false}
+{"id": "word_sorting#157", "adapter": "alone_d2.pt", "out": "artful castrate cancelled citadel croon ear inspiration glaucous marque mckinley pesticide relish rothschild school endpoint excite endpoint excite artful castrate cancelled citadel croon ear inspiration glaucous marque mckinley pesticide relish rothschild school endpoint excite artful castrate cancelled citadel croon ear inspiration glaucous marque mckinley pesticide relish rothschild school endpoint excite artful castrate cancelled citadel croon ear inspiration glaucous marque mckinley pesticide relish rothschild school endpoint excite artful castrate cancelled citadel croon ear inspiration glaucous marque mckinley pesticide relish rothschild school endpoint excite artful castrate cancelled citadel croon ear inspiration glaucous marque mckinley pesticide relish rothschild school endpoint excite artful castrate cancelled citadel croon ear inspiration glaucous marque mckinley pesticide relish rothschild school endpoint excite artful castrate cancelled citadel croon ear inspiration glaucous marque mckinley pesticide relish rothschild school endpoint excite artful castrate cancelled citadel croon ear inspiration glaucous marque mckinley pesticide relish rothschild school endpoint excite artful castrate cancelled citadel croon ear inspiration glaucous marque mckinley pesticide relish rothschild school endpoint excite artful castrate cancelled citadel croon ear inspiration glaucous marque mckinley pesticide relish rothschild school endpoint", "ntok": 320, "cap": true, "pred": "artful castrate cancelled citadel croon ear inspiration glaucous marque mckinley pesticide relish rothschild school endpoint excite endpoint excite artful castrate cancelled citadel croon ear inspiration glaucous marque mckinley pesticide relish rothschild school endpoint excite artful castrate cancelled citadel croon ear inspiration glaucous marque mckinley pesticide relish rothschild school endpoint excite artful castrate cancelled citadel croon ear inspiration glaucous marque mckinley pesticide relish rothschild school endpoint excite artful castrate cancelled citadel croon ear inspiration glaucous marque mckinley pesticide relish rothschild school endpoint excite artful castrate cancelled citadel croon ear inspiration glaucous marque mckinley pesticide relish rothschild school endpoint excite artful castrate cancelled citadel croon ear inspiration glaucous marque mckinley pesticide relish rothschild school endpoint excite artful castrate cancelled citadel croon ear inspiration glaucous marque mckinley pesticide relish rothschild school endpoint excite artful castrate cancelled citadel croon ear inspiration glaucous marque mckinley pesticide relish rothschild school endpoint excite artful castrate cancelled citadel croon ear inspiration glaucous marque mckinley pesticide relish rothschild school endpoint excite artful castrate cancelled citadel croon ear inspiration glaucous marque mckinley pesticide relish rothschild school endpoint", "right": false}
+{"id": "word_sorting#126", "adapter": "alone_d2.pt", "out": "beefsteak birthplace helical musicology banshee obstinate protoplasmic sap state vasoconstriction uptrend postcondition junctor bicycle beware", "ntok": 32, "cap": false, "pred": "beefsteak birthplace helical musicology banshee obstinate protoplasmic sap state vasoconstriction uptrend postcondition junctor bicycle beware", "right": false}
+{"id": "word_sorting#85", "adapter": "alone_d2.pt", "out": "besetting boyd detergent intangible groove hide ovipositor menlo counterweight spumoni sans nv ovipositor", "ntok": 26, "cap": false, "pred": "besetting boyd detergent intangible groove hide ovipositor menlo counterweight spumoni sans nv ovipositor", "right": false}
+{"id": "word_sorting#76", "adapter": "alone_d2.pt", "out": "astigmat godson boyish coriolanus cutlet leather heaven highwaymen musky muscular paula scavenge synaptic creak easternmost zinc So the answer is zinc astigmat boyish coriolanus cutlet easternmost godson heaven highwaymen musky paula scavenge synaptic creak", "ntok": 60, "cap": false, "pred": "zinc astigmat boyish coriolanus cutlet easternmost godson heaven highwaymen musky paula scavenge synaptic creak", "right": false}
+{"id": "word_sorting#214", "adapter": "alone_d2.pt", "out": "anaplasmosis bumble chopstick clue fresco footwork ingot fiesta orthography pilate storey saul smalley teen palisade so the answer is", "ntok": 36, "cap": false, "pred": "anaplasmosis bumble chopstick clue fresco footwork ingot fiesta orthography pilate storey saul smalley teen palisade", "right": false}
+{"id": "word_sorting#217", "adapter": "alone_d2.pt", "out": "homeobox bone convergent doleful hindustan ia sweatshirt wagoneer So the answer is ia homeobox convergent doleful hindustan bone wagoneer sweatshirt", "ntok": 38, "cap": false, "pred": "ia homeobox convergent doleful hindustan bone wagoneer sweatshirt", "right": false}
+{"id": "word_sorting#182", "adapter": "alone_d2.pt", "out": "eft faulkner headboard irishman lobby phillip phylum residue sulfanilamide kingsley calmer upholster nary nary phillip phylum peaceable residue irishman ouzo sanitization capricious calorie fragile gastrointestinal stamp so the answer is", "ntok": 56, "cap": false, "pred": "eft faulkner headboard irishman lobby phillip phylum residue sulfanilamide kingsley upholster nary nary phillip phylum peaceable residue irishman ouzo capricious fragile gastrointestinal stamp", "right": false}
+{"id": "word_sorting#107", "adapter": "alone_d2.pt", "out": "mainstream malformed bivalve o'connell paunchy twelvefold mortify sleuth vinegar umbilical So the answer is bivalve o'connell mainstream malformed paunchy mortify twelvefold sleuth vinegar umbilical", "ntok": 50, "cap": false, "pred": "bivalve o'connell mainstream malformed paunchy mortify twelvefold sleuth vinegar umbilical", "right": false}
+{"id": "word_sorting#174", "adapter": "alone_d2.pt", "out": "mater inebriate gibson dean formula eosine mulligatawny rica sigmund vassar So the answer is formula dean eosine gibson inebriate mater mulligatawny rica sigmund vassar", "ntok": 53, "cap": false, "pred": "formula dean eosine gibson inebriate mater mulligatawny rica sigmund vassar", "right": false}
+{"id": "word_sorting#63", "adapter": "alone_d2.pt", "out": "cocksure comet heusen injun hydrate manley pincer snippet spokesperson So the answer is heusen comet cocksure injun hydrate manley pincer snippet spokesperson", "ntok": 36, "cap": false, "pred": "heusen comet cocksure injun hydrate manley pincer snippet spokesperson", "right": false}
+{"id": "word_sorting#118", "adapter": "alone_d2.pt", "out": "ineradicable flagellate bodyguard commensal flagellate flotation involve miff jocund postprocess so the answer is flagellate bodyguard commensal involve flagellate flotation miff jocund postprocess so the answer is flagellate bodyguard commensal involve flagellate flotation miff jocund postprocess", "ntok": 71, "cap": false, "pred": "flagellate bodyguard commensal involve flagellate flotation miff jocund postprocess", "right": false}
+{"id": "word_sorting#17", "adapter": "alone_d2.pt", "out": "audacious bulrush battleground candidature filamentous harris intervenor municipal rubicund sensate semaphore xylophone\n\nSo the answer is harris audacious bulrush candidature filamentous intervenor harris rubicund sensate municipal semaphore xylophone battleground", "ntok": 53, "cap": false, "pred": "harris audacious bulrush filamentous intervenor harris rubicund sensate municipal semaphore xylophone battleground", "right": false}
+{"id": "word_sorting#105", "adapter": "alone_d2.pt", "out": "arenaceous baccarat bowman blare granola hollandaise earl inauspicious metaphoric penises supranational psyche roadster quran quarantine mackenzie supranational pedro brass", "ntok": 41, "cap": false, "pred": "arenaceous baccarat bowman blare granola hollandaise earl inauspicious metaphoric supranational psyche roadster quarantine mackenzie supranational pedro", "right": false}
+{"id": "word_sorting#75", "adapter": "alone_d2.pt", "out": "carport firewood introvert tiresome sweepstake So the answer is firewood introvert carport sweepstake tiresome", "ntok": 26, "cap": false, "pred": "firewood introvert carport sweepstake tiresome", "right": false}
+{"id": "word_sorting#180", "adapter": "alone_d2.pt", "out": "alkali breach falsetto hyperboloid buckle mirth parmesan nagasaki liquidate So the answer is alkali breach falsetto buckle hyperboloid parmesan mirth nagasaki liquidate", "ntok": 42, "cap": false, "pred": "alkali breach falsetto buckle hyperboloid parmesan mirth nagasaki liquidate", "right": false}
+{"id": "word_sorting#227", "adapter": "alone_d2.pt", "out": "abc adaptador abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc adjectives abc ad", "ntok": 320, "cap": true, "pred": "abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc", "right": false}
+{"id": "word_sorting#52", "adapter": "alone_d2.pt", "out": "jugoslavia jugoslavia polyhedron retrorocket scoot walnut So the answer is polyhedron jugoslavia retrorocket scoot walnut", "ntok": 31, "cap": false, "pred": "polyhedron jugoslavia retrorocket scoot walnut", "right": false}
+{"id": "word_sorting#10", "adapter": "alone_d2.pt", "out": "burley bela arapaho bacteria bock So the answer is bela arapaho bacteria burley bock", "ntok": 24, "cap": false, "pred": "bela arapaho bacteria burley bock", "right": false}
+{"id": "word_sorting#39", "adapter": "alone_d2.pt", "out": "broaden envy", "ntok": 4, "cap": false, "pred": "broaden envy", "right": true}
+{"id": "word_sorting#37", "adapter": "alone_d2.pt", "out": "az accomplice fairfax emission incantation clatter circumcircle doff fairfax labour choral crepe choral circumcircle doff emission incantation tea ride pleura prig pleura prig ride so the answer is", "ntok": 47, "cap": false, "pred": "az accomplice fairfax emission incantation clatter circumcircle doff fairfax labour choral crepe choral circumcircle doff emission incantation tea ride pleura prig pleura prig ride", "right": false}
+{"id": "word_sorting#206", "adapter": "alone_d2.pt", "out": "emancipate envious army planetaria pooh scotia wink So the answer is yes", "ntok": 20, "cap": false, "pred": "emancipate envious army planetaria pooh scotia wink", "right": false}
+{"id": "date_understanding#201", "adapter": "alone_d3.pt", "out": "So the answer is (A)", "ntok": 7, "cap": false, "pred": "(A)", "right": true}
+{"id": "date_understanding#6", "adapter": "alone_d3.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": false}
+{"id": "date_understanding#161", "adapter": "alone_d3.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": false}
+{"id": "date_understanding#222", "adapter": "alone_d3.pt", "out": "So the answer is (A)", "ntok": 7, "cap": false, "pred": "(A)", "right": true}
+{"id": "date_understanding#50", "adapter": "alone_d3.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": true}
+{"id": "date_understanding#167", "adapter": "alone_d3.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "date_understanding#101", "adapter": "alone_d3.pt", "out": "So the answer is D", "ntok": 5, "cap": false, "pred": "(D)", "right": true}
+{"id": "date_understanding#186", "adapter": "alone_d3.pt", "out": "So the answer is (B)", "ntok": 7, "cap": false, "pred": "(B)", "right": false}
+{"id": "date_understanding#132", "adapter": "alone_d3.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "date_understanding#54", "adapter": "alone_d3.pt", "out": "So the answer is (E)", "ntok": 7, "cap": false, "pred": "(E)", "right": false}
+{"id": "date_understanding#57", "adapter": "alone_d3.pt", "out": "So the answer is (F)", "ntok": 7, "cap": false, "pred": "(F)", "right": false}
+{"id": "date_understanding#193", "adapter": "alone_d3.pt", "out": "So the answer is (C)", "ntok": 7, "cap": false, "pred": "(C)", "right": true}
+{"id": "date_understanding#158", "adapter": "alone_d3.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "date_understanding#232", "adapter": "alone_d3.pt", "out": "So the answer is (B)", "ntok": 7, "cap": false, "pred": "(B)", "right": true}
+{"id": "date_understanding#99", "adapter": "alone_d3.pt", "out": "So the answer is (E)", "ntok": 7, "cap": false, "pred": "(E)", "right": false}
+{"id": "date_understanding#205", "adapter": "alone_d3.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "date_understanding#119", "adapter": "alone_d3.pt", "out": "So the answer is (E)", "ntok": 7, "cap": false, "pred": "(E)", "right": true}
+{"id": "date_understanding#116", "adapter": "alone_d3.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": true}
+{"id": "date_understanding#74", "adapter": "alone_d3.pt", "out": "So the answer is (C)", "ntok": 7, "cap": false, "pred": "(C)", "right": true}
+{"id": "date_understanding#141", "adapter": "alone_d3.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": false}
+{"id": "date_understanding#128", "adapter": "alone_d3.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": true}
+{"id": "date_understanding#19", "adapter": "alone_d3.pt", "out": "So the answer is (B)", "ntok": 7, "cap": false, "pred": "(B)", "right": false}
+{"id": "date_understanding#164", "adapter": "alone_d3.pt", "out": "So the answer is (F)", "ntok": 7, "cap": false, "pred": "(F)", "right": false}
+{"id": "date_understanding#162", "adapter": "alone_d3.pt", "out": "So the answer is (A)", "ntok": 7, "cap": false, "pred": "(A)", "right": true}
+{"id": "date_understanding#221", "adapter": "alone_d3.pt", "out": "So the answer is (A)", "ntok": 7, "cap": false, "pred": "(A)", "right": true}
+{"id": "date_understanding#207", "adapter": "alone_d3.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": true}
+{"id": "date_understanding#95", "adapter": "alone_d3.pt", "out": "So the answer is (B)", "ntok": 7, "cap": false, "pred": "(B)", "right": false}
+{"id": "date_understanding#243", "adapter": "alone_d3.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "date_understanding#166", "adapter": "alone_d3.pt", "out": "So the answer is (F)", "ntok": 7, "cap": false, "pred": "(F)", "right": true}
+{"id": "date_understanding#28", "adapter": "alone_d3.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": false}
+{"id": "dyck_languages#124", "adapter": "alone_d3.pt", "out": "> }", "ntok": 2, "cap": false, "pred": "> }", "right": false}
+{"id": "dyck_languages#53", "adapter": "alone_d3.pt", "out": "} }", "ntok": 2, "cap": false, "pred": "} }", "right": false}
+{"id": "dyck_languages#238", "adapter": "alone_d3.pt", "out": "} >", "ntok": 2, "cap": false, "pred": "} >", "right": true}
+{"id": "dyck_languages#227", "adapter": "alone_d3.pt", "out": ")", "ntok": 1, "cap": false, "pred": ")", "right": false}
+{"id": "dyck_languages#129", "adapter": "alone_d3.pt", "out": "} ]", "ntok": 2, "cap": false, "pred": "} ]", "right": false}
+{"id": "dyck_languages#12", "adapter": "alone_d3.pt", "out": "]", "ntok": 1, "cap": false, "pred": "]", "right": true}
+{"id": "dyck_languages#233", "adapter": "alone_d3.pt", "out": "}", "ntok": 1, "cap": false, "pred": "}", "right": true}
+{"id": "dyck_languages#82", "adapter": "alone_d3.pt", "out": "So the answer is", "ntok": 4, "cap": false, "pred": null, "right": false}
+{"id": "dyck_languages#45", "adapter": "alone_d3.pt", "out": "> } >", "ntok": 3, "cap": false, "pred": "> } >", "right": false}
+{"id": "dyck_languages#178", "adapter": "alone_d3.pt", "out": "No}", "ntok": 2, "cap": false, "pred": "}", "right": false}
+{"id": "dyck_languages#248", "adapter": "alone_d3.pt", "out": "]", "ntok": 1, "cap": false, "pred": "]", "right": false}
+{"id": "dyck_languages#182", "adapter": "alone_d3.pt", "out": "}", "ntok": 1, "cap": false, "pred": "}", "right": true}
+{"id": "dyck_languages#229", "adapter": "alone_d3.pt", "out": "] }", "ntok": 2, "cap": false, "pred": "] }", "right": true}
+{"id": "dyck_languages#163", "adapter": "alone_d3.pt", "out": ")", "ntok": 1, "cap": false, "pred": ")", "right": true}
+{"id": "dyck_languages#179", "adapter": "alone_d3.pt", "out": "} ]", "ntok": 2, "cap": false, "pred": "} ]", "right": true}
+{"id": "dyck_languages#128", "adapter": "alone_d3.pt", "out": ">", "ntok": 1, "cap": false, "pred": ">", "right": true}
+{"id": "dyck_languages#3", "adapter": "alone_d3.pt", "out": "} )", "ntok": 2, "cap": false, "pred": "} )", "right": false}
+{"id": "dyck_languages#220", "adapter": "alone_d3.pt", "out": "> }", "ntok": 2, "cap": false, "pred": "> }", "right": false}
+{"id": "dyck_languages#190", "adapter": "alone_d3.pt", "out": ") ] }", "ntok": 3, "cap": false, "pred": ") ] }", "right": true}
+{"id": "dyck_languages#235", "adapter": "alone_d3.pt", "out": ">", "ntok": 1, "cap": false, "pred": ">", "right": true}
+{"id": "dyck_languages#145", "adapter": "alone_d3.pt", "out": "]", "ntok": 1, "cap": false, "pred": "]", "right": false}
+{"id": "dyck_languages#123", "adapter": "alone_d3.pt", "out": "> ]", "ntok": 2, "cap": false, "pred": "> ]", "right": true}
+{"id": "dyck_languages#173", "adapter": "alone_d3.pt", "out": "> >", "ntok": 2, "cap": false, "pred": "> >", "right": false}
+{"id": "dyck_languages#33", "adapter": "alone_d3.pt", "out": "So the answer is", "ntok": 4, "cap": false, "pred": null, "right": false}
+{"id": "dyck_languages#133", "adapter": "alone_d3.pt", "out": "}", "ntok": 1, "cap": false, "pred": "}", "right": false}
+{"id": "dyck_languages#79", "adapter": "alone_d3.pt", "out": "] >", "ntok": 2, "cap": false, "pred": "] >", "right": false}
+{"id": "dyck_languages#111", "adapter": "alone_d3.pt", "out": "} }", "ntok": 2, "cap": false, "pred": "} }", "right": false}
+{"id": "dyck_languages#155", "adapter": "alone_d3.pt", "out": "} >", "ntok": 2, "cap": false, "pred": "} >", "right": false}
+{"id": "dyck_languages#25", "adapter": "alone_d3.pt", "out": "]", "ntok": 1, "cap": false, "pred": "]", "right": true}
+{"id": "dyck_languages#153", "adapter": "alone_d3.pt", "out": "So the answer is", "ntok": 4, "cap": false, "pred": null, "right": false}
+{"id": "causal_judgement#106", "adapter": "alone_d4.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": false}
+{"id": "causal_judgement#169", "adapter": "alone_d4.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": false}
+{"id": "causal_judgement#27", "adapter": "alone_d4.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": false}
+{"id": "causal_judgement#168", "adapter": "alone_d4.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": true}
+{"id": "causal_judgement#75", "adapter": "alone_d4.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": false}
+{"id": "causal_judgement#37", "adapter": "alone_d4.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": false}
+{"id": "causal_judgement#71", "adapter": "alone_d4.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": false}
+{"id": "causal_judgement#42", "adapter": "alone_d4.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": false}
+{"id": "causal_judgement#112", "adapter": "alone_d4.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": true}
+{"id": "causal_judgement#108", "adapter": "alone_d4.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": true}
+{"id": "causal_judgement#131", "adapter": "alone_d4.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": false}
+{"id": "causal_judgement#23", "adapter": "alone_d4.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": true}
+{"id": "causal_judgement#115", "adapter": "alone_d4.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": false}
+{"id": "causal_judgement#151", "adapter": "alone_d4.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": false}
+{"id": "causal_judgement#1", "adapter": "alone_d4.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": true}
+{"id": "causal_judgement#92", "adapter": "alone_d4.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": false}
+{"id": "causal_judgement#73", "adapter": "alone_d4.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": false}
+{"id": "causal_judgement#130", "adapter": "alone_d4.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": true}
+{"id": "causal_judgement#35", "adapter": "alone_d4.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": true}
+{"id": "causal_judgement#136", "adapter": "alone_d4.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": false}
+{"id": "causal_judgement#109", "adapter": "alone_d4.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": false}
+{"id": "causal_judgement#85", "adapter": "alone_d4.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": true}
+{"id": "causal_judgement#82", "adapter": "alone_d4.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": false}
+{"id": "causal_judgement#81", "adapter": "alone_d4.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": false}
+{"id": "causal_judgement#179", "adapter": "alone_d4.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": true}
+{"id": "logical_deduction_three_objects#30", "adapter": "alone_d4.pt", "out": "So the answer is (C)", "ntok": 7, "cap": false, "pred": "(C)", "right": true}
+{"id": "logical_deduction_three_objects#55", "adapter": "alone_d4.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "logical_deduction_three_objects#159", "adapter": "alone_d4.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "logical_deduction_three_objects#183", "adapter": "alone_d4.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": true}
+{"id": "logical_deduction_three_objects#174", "adapter": "alone_d4.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": false}
+{"id": "logical_deduction_three_objects#79", "adapter": "alone_d4.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": false}
+{"id": "logical_deduction_three_objects#84", "adapter": "alone_d4.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "logical_deduction_three_objects#54", "adapter": "alone_d4.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "logical_deduction_three_objects#45", "adapter": "alone_d4.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "logical_deduction_three_objects#17", "adapter": "alone_d4.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "logical_deduction_three_objects#145", "adapter": "alone_d4.pt", "out": "So the answer is (C)", "ntok": 7, "cap": false, "pred": "(C)", "right": true}
+{"id": "logical_deduction_three_objects#13", "adapter": "alone_d4.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "logical_deduction_three_objects#72", "adapter": "alone_d4.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "logical_deduction_three_objects#125", "adapter": "alone_d4.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "logical_deduction_three_objects#201", "adapter": "alone_d4.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": true}
+{"id": "logical_deduction_three_objects#9", "adapter": "alone_d4.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "logical_deduction_three_objects#195", "adapter": "alone_d4.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": false}
+{"id": "logical_deduction_three_objects#74", "adapter": "alone_d4.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": true}
+{"id": "logical_deduction_three_objects#98", "adapter": "alone_d4.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "logical_deduction_three_objects#109", "adapter": "alone_d4.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": true}
+{"id": "logical_deduction_three_objects#158", "adapter": "alone_d4.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "logical_deduction_three_objects#155", "adapter": "alone_d4.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "logical_deduction_three_objects#181", "adapter": "alone_d4.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "logical_deduction_three_objects#154", "adapter": "alone_d4.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "logical_deduction_three_objects#69", "adapter": "alone_d4.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "logical_deduction_three_objects#162", "adapter": "alone_d4.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": true}
+{"id": "logical_deduction_three_objects#165", "adapter": "alone_d4.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "logical_deduction_three_objects#176", "adapter": "alone_d4.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "logical_deduction_three_objects#245", "adapter": "alone_d4.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": true}
+{"id": "logical_deduction_three_objects#194", "adapter": "alone_d4.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "navigate#42", "adapter": "alone_d5.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": true}
+{"id": "navigate#215", "adapter": "alone_d5.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": true}
+{"id": "navigate#174", "adapter": "alone_d5.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": true}
+{"id": "navigate#146", "adapter": "alone_d5.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": false}
+{"id": "navigate#147", "adapter": "alone_d5.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": false}
+{"id": "navigate#45", "adapter": "alone_d5.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": true}
+{"id": "navigate#103", "adapter": "alone_d5.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": true}
+{"id": "navigate#81", "adapter": "alone_d5.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": false}
+{"id": "navigate#115", "adapter": "alone_d5.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": true}
+{"id": "navigate#124", "adapter": "alone_d5.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": true}
+{"id": "navigate#249", "adapter": "alone_d5.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": true}
+{"id": "navigate#13", "adapter": "alone_d5.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": false}
+{"id": "navigate#55", "adapter": "alone_d5.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": true}
+{"id": "navigate#229", "adapter": "alone_d5.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": true}
+{"id": "navigate#12", "adapter": "alone_d5.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": true}
+{"id": "navigate#221", "adapter": "alone_d5.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": true}
+{"id": "navigate#160", "adapter": "alone_d5.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": true}
+{"id": "navigate#79", "adapter": "alone_d5.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": false}
+{"id": "navigate#127", "adapter": "alone_d5.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": true}
+{"id": "navigate#192", "adapter": "alone_d5.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": true}
+{"id": "navigate#235", "adapter": "alone_d5.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": true}
+{"id": "navigate#22", "adapter": "alone_d5.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": true}
+{"id": "navigate#198", "adapter": "alone_d5.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": true}
+{"id": "navigate#141", "adapter": "alone_d5.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": false}
+{"id": "navigate#35", "adapter": "alone_d5.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": false}
+{"id": "navigate#149", "adapter": "alone_d5.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": false}
+{"id": "navigate#59", "adapter": "alone_d5.pt", "out": "Yes", "ntok": 1, "cap": false, "pred": "Yes", "right": true}
+{"id": "navigate#161", "adapter": "alone_d5.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": true}
+{"id": "navigate#156", "adapter": "alone_d5.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": true}
+{"id": "navigate#1", "adapter": "alone_d5.pt", "out": "No", "ntok": 1, "cap": false, "pred": "No", "right": true}
+{"id": "snarks#43", "adapter": "alone_d5.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "snarks#167", "adapter": "alone_d5.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "snarks#26", "adapter": "alone_d5.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": false}
+{"id": "snarks#122", "adapter": "alone_d5.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": false}
+{"id": "snarks#33", "adapter": "alone_d5.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "snarks#16", "adapter": "alone_d5.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "snarks#9", "adapter": "alone_d5.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "snarks#2", "adapter": "alone_d5.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": false}
+{"id": "snarks#38", "adapter": "alone_d5.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "snarks#143", "adapter": "alone_d5.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": false}
+{"id": "snarks#170", "adapter": "alone_d5.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "snarks#18", "adapter": "alone_d5.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "snarks#90", "adapter": "alone_d5.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": false}
+{"id": "snarks#63", "adapter": "alone_d5.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "snarks#104", "adapter": "alone_d5.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": false}
+{"id": "snarks#39", "adapter": "alone_d5.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": false}
+{"id": "snarks#124", "adapter": "alone_d5.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": false}
+{"id": "snarks#55", "adapter": "alone_d5.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": false}
+{"id": "temporal_sequences#9", "adapter": "alone_d6.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "temporal_sequences#248", "adapter": "alone_d6.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "temporal_sequences#224", "adapter": "alone_d6.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "temporal_sequences#157", "adapter": "alone_d6.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "temporal_sequences#216", "adapter": "alone_d6.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "temporal_sequences#5", "adapter": "alone_d6.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "temporal_sequences#107", "adapter": "alone_d6.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "temporal_sequences#86", "adapter": "alone_d6.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": true}
+{"id": "temporal_sequences#162", "adapter": "alone_d6.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "temporal_sequences#173", "adapter": "alone_d6.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "temporal_sequences#83", "adapter": "alone_d6.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "temporal_sequences#71", "adapter": "alone_d6.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": true}
+{"id": "temporal_sequences#105", "adapter": "alone_d6.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": true}
+{"id": "temporal_sequences#146", "adapter": "alone_d6.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "temporal_sequences#246", "adapter": "alone_d6.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": true}
+{"id": "temporal_sequences#112", "adapter": "alone_d6.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "temporal_sequences#237", "adapter": "alone_d6.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "temporal_sequences#19", "adapter": "alone_d6.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "temporal_sequences#40", "adapter": "alone_d6.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": true}
+{"id": "temporal_sequences#59", "adapter": "alone_d6.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "temporal_sequences#152", "adapter": "alone_d6.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "temporal_sequences#200", "adapter": "alone_d6.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "temporal_sequences#134", "adapter": "alone_d6.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "temporal_sequences#206", "adapter": "alone_d6.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "temporal_sequences#25", "adapter": "alone_d6.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "temporal_sequences#12", "adapter": "alone_d6.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "temporal_sequences#119", "adapter": "alone_d6.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "temporal_sequences#93", "adapter": "alone_d6.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": true}
+{"id": "temporal_sequences#91", "adapter": "alone_d6.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "temporal_sequences#97", "adapter": "alone_d6.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "tracking_shuffled_objects_five_objects#228", "adapter": "alone_d6.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": false}
+{"id": "tracking_shuffled_objects_five_objects#142", "adapter": "alone_d6.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": false}
+{"id": "tracking_shuffled_objects_five_objects#99", "adapter": "alone_d6.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "tracking_shuffled_objects_five_objects#229", "adapter": "alone_d6.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": false}
+{"id": "tracking_shuffled_objects_five_objects#17", "adapter": "alone_d6.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": false}
+{"id": "tracking_shuffled_objects_five_objects#195", "adapter": "alone_d6.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": false}
+{"id": "tracking_shuffled_objects_five_objects#150", "adapter": "alone_d6.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": false}
+{"id": "tracking_shuffled_objects_five_objects#129", "adapter": "alone_d6.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "tracking_shuffled_objects_five_objects#52", "adapter": "alone_d6.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": false}
+{"id": "tracking_shuffled_objects_five_objects#67", "adapter": "alone_d6.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": false}
+{"id": "tracking_shuffled_objects_five_objects#125", "adapter": "alone_d6.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": false}
+{"id": "tracking_shuffled_objects_five_objects#84", "adapter": "alone_d6.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": false}
+{"id": "tracking_shuffled_objects_five_objects#223", "adapter": "alone_d6.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": false}
+{"id": "tracking_shuffled_objects_five_objects#137", "adapter": "alone_d6.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": false}
+{"id": "tracking_shuffled_objects_five_objects#100", "adapter": "alone_d6.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": false}
+{"id": "tracking_shuffled_objects_five_objects#224", "adapter": "alone_d6.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": false}
+{"id": "tracking_shuffled_objects_five_objects#47", "adapter": "alone_d6.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": false}
+{"id": "tracking_shuffled_objects_five_objects#68", "adapter": "alone_d6.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": false}
+{"id": "tracking_shuffled_objects_five_objects#117", "adapter": "alone_d6.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": false}
+{"id": "tracking_shuffled_objects_five_objects#38", "adapter": "alone_d6.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": false}
+{"id": "tracking_shuffled_objects_five_objects#15", "adapter": "alone_d6.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": false}
+{"id": "tracking_shuffled_objects_five_objects#30", "adapter": "alone_d6.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "tracking_shuffled_objects_five_objects#197", "adapter": "alone_d6.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": false}
+{"id": "tracking_shuffled_objects_five_objects#5", "adapter": "alone_d6.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": true}
+{"id": "tracking_shuffled_objects_five_objects#216", "adapter": "alone_d6.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": false}
+{"id": "tracking_shuffled_objects_five_objects#71", "adapter": "alone_d6.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "tracking_shuffled_objects_five_objects#108", "adapter": "alone_d6.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "tracking_shuffled_objects_five_objects#61", "adapter": "alone_d6.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": false}
+{"id": "tracking_shuffled_objects_five_objects#244", "adapter": "alone_d6.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": false}
+{"id": "tracking_shuffled_objects_five_objects#222", "adapter": "alone_d6.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": false}
+{"id": "hyperbaton#123", "adapter": "alone_d7.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "hyperbaton#21", "adapter": "alone_d7.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "hyperbaton#179", "adapter": "alone_d7.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "hyperbaton#153", "adapter": "alone_d7.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "hyperbaton#184", "adapter": "alone_d7.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "hyperbaton#198", "adapter": "alone_d7.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "hyperbaton#94", "adapter": "alone_d7.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "hyperbaton#217", "adapter": "alone_d7.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "hyperbaton#135", "adapter": "alone_d7.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "hyperbaton#118", "adapter": "alone_d7.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "hyperbaton#0", "adapter": "alone_d7.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "hyperbaton#14", "adapter": "alone_d7.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "hyperbaton#213", "adapter": "alone_d7.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "hyperbaton#185", "adapter": "alone_d7.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "hyperbaton#160", "adapter": "alone_d7.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "hyperbaton#183", "adapter": "alone_d7.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "hyperbaton#116", "adapter": "alone_d7.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "hyperbaton#72", "adapter": "alone_d7.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": false}
+{"id": "hyperbaton#137", "adapter": "alone_d7.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "hyperbaton#145", "adapter": "alone_d7.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "hyperbaton#36", "adapter": "alone_d7.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "hyperbaton#75", "adapter": "alone_d7.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "hyperbaton#223", "adapter": "alone_d7.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "hyperbaton#25", "adapter": "alone_d7.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "hyperbaton#150", "adapter": "alone_d7.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "hyperbaton#33", "adapter": "alone_d7.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "hyperbaton#232", "adapter": "alone_d7.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "hyperbaton#29", "adapter": "alone_d7.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "hyperbaton#180", "adapter": "alone_d7.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "hyperbaton#126", "adapter": "alone_d7.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "salient_translation_error_detection#146", "adapter": "alone_d7.pt", "out": "(F)", "ntok": 2, "cap": false, "pred": "(F)", "right": true}
+{"id": "salient_translation_error_detection#248", "adapter": "alone_d7.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": true}
+{"id": "salient_translation_error_detection#148", "adapter": "alone_d7.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "salient_translation_error_detection#239", "adapter": "alone_d7.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": false}
+{"id": "salient_translation_error_detection#149", "adapter": "alone_d7.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": false}
+{"id": "salient_translation_error_detection#21", "adapter": "alone_d7.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "salient_translation_error_detection#233", "adapter": "alone_d7.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": false}
+{"id": "salient_translation_error_detection#26", "adapter": "alone_d7.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "salient_translation_error_detection#105", "adapter": "alone_d7.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "salient_translation_error_detection#65", "adapter": "alone_d7.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": false}
+{"id": "salient_translation_error_detection#85", "adapter": "alone_d7.pt", "out": "(F)", "ntok": 2, "cap": false, "pred": "(F)", "right": true}
+{"id": "salient_translation_error_detection#69", "adapter": "alone_d7.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": false}
+{"id": "salient_translation_error_detection#196", "adapter": "alone_d7.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": false}
+{"id": "salient_translation_error_detection#28", "adapter": "alone_d7.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": false}
+{"id": "salient_translation_error_detection#236", "adapter": "alone_d7.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "salient_translation_error_detection#46", "adapter": "alone_d7.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": false}
+{"id": "salient_translation_error_detection#75", "adapter": "alone_d7.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": false}
+{"id": "salient_translation_error_detection#114", "adapter": "alone_d7.pt", "out": "(F)", "ntok": 2, "cap": false, "pred": "(F)", "right": false}
+{"id": "salient_translation_error_detection#67", "adapter": "alone_d7.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "salient_translation_error_detection#17", "adapter": "alone_d7.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": false}
+{"id": "salient_translation_error_detection#92", "adapter": "alone_d7.pt", "out": "(F)", "ntok": 2, "cap": false, "pred": "(F)", "right": false}
+{"id": "salient_translation_error_detection#162", "adapter": "alone_d7.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": false}
+{"id": "salient_translation_error_detection#44", "adapter": "alone_d7.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": false}
+{"id": "salient_translation_error_detection#144", "adapter": "alone_d7.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "salient_translation_error_detection#73", "adapter": "alone_d7.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "salient_translation_error_detection#38", "adapter": "alone_d7.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": true}
+{"id": "salient_translation_error_detection#84", "adapter": "alone_d7.pt", "out": "(F)", "ntok": 2, "cap": false, "pred": "(F)", "right": true}
+{"id": "salient_translation_error_detection#212", "adapter": "alone_d7.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": false}
+{"id": "salient_translation_error_detection#107", "adapter": "alone_d7.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": true}
+{"id": "salient_translation_error_detection#18", "adapter": "alone_d7.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "reasoning_about_colored_objects#220", "adapter": "alone_d8.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": false}
+{"id": "reasoning_about_colored_objects#73", "adapter": "alone_d8.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": false}
+{"id": "reasoning_about_colored_objects#91", "adapter": "alone_d8.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "reasoning_about_colored_objects#136", "adapter": "alone_d8.pt", "out": "(R)", "ntok": 2, "cap": false, "pred": "(R)", "right": true}
+{"id": "reasoning_about_colored_objects#85", "adapter": "alone_d8.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": false}
+{"id": "reasoning_about_colored_objects#33", "adapter": "alone_d8.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "reasoning_about_colored_objects#178", "adapter": "alone_d8.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": true}
+{"id": "reasoning_about_colored_objects#89", "adapter": "alone_d8.pt", "out": "(R)", "ntok": 2, "cap": false, "pred": "(R)", "right": false}
+{"id": "reasoning_about_colored_objects#194", "adapter": "alone_d8.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "reasoning_about_colored_objects#101", "adapter": "alone_d8.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "reasoning_about_colored_objects#167", "adapter": "alone_d8.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": false}
+{"id": "reasoning_about_colored_objects#206", "adapter": "alone_d8.pt", "out": "(K)", "ntok": 2, "cap": false, "pred": "(K)", "right": true}
+{"id": "reasoning_about_colored_objects#48", "adapter": "alone_d8.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "reasoning_about_colored_objects#159", "adapter": "alone_d8.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "reasoning_about_colored_objects#39", "adapter": "alone_d8.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": true}
+{"id": "reasoning_about_colored_objects#210", "adapter": "alone_d8.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": false}
+{"id": "reasoning_about_colored_objects#0", "adapter": "alone_d8.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "reasoning_about_colored_objects#64", "adapter": "alone_d8.pt", "out": "(Q)", "ntok": 2, "cap": false, "pred": "(Q)", "right": true}
+{"id": "reasoning_about_colored_objects#56", "adapter": "alone_d8.pt", "out": "(R)", "ntok": 2, "cap": false, "pred": "(R)", "right": false}
+{"id": "reasoning_about_colored_objects#230", "adapter": "alone_d8.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "reasoning_about_colored_objects#94", "adapter": "alone_d8.pt", "out": "(F)", "ntok": 2, "cap": false, "pred": "(F)", "right": true}
+{"id": "reasoning_about_colored_objects#123", "adapter": "alone_d8.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "reasoning_about_colored_objects#60", "adapter": "alone_d8.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": false}
+{"id": "reasoning_about_colored_objects#195", "adapter": "alone_d8.pt", "out": "(R)", "ntok": 2, "cap": false, "pred": "(R)", "right": true}
+{"id": "reasoning_about_colored_objects#46", "adapter": "alone_d8.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "reasoning_about_colored_objects#129", "adapter": "alone_d8.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "reasoning_about_colored_objects#153", "adapter": "alone_d8.pt", "out": "(Q)", "ntok": 2, "cap": false, "pred": "(Q)", "right": false}
+{"id": "reasoning_about_colored_objects#15", "adapter": "alone_d8.pt", "out": "(M)", "ntok": 2, "cap": false, "pred": "(M)", "right": true}
+{"id": "reasoning_about_colored_objects#241", "adapter": "alone_d8.pt", "out": "(Q)", "ntok": 2, "cap": false, "pred": "(Q)", "right": true}
+{"id": "reasoning_about_colored_objects#151", "adapter": "alone_d8.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": false}
+{"id": "object_counting#246", "adapter": "alone_d9.pt", "out": "8", "ntok": 1, "cap": false, "pred": "8", "right": false}
+{"id": "object_counting#89", "adapter": "alone_d9.pt", "out": "9", "ntok": 1, "cap": false, "pred": "9", "right": false}
+{"id": "object_counting#16", "adapter": "alone_d9.pt", "out": "15", "ntok": 2, "cap": false, "pred": "15", "right": false}
+{"id": "object_counting#45", "adapter": "alone_d9.pt", "out": "4", "ntok": 1, "cap": false, "pred": "4", "right": true}
+{"id": "object_counting#116", "adapter": "alone_d9.pt", "out": "11", "ntok": 2, "cap": false, "pred": "11", "right": true}
+{"id": "object_counting#25", "adapter": "alone_d9.pt", "out": "7", "ntok": 1, "cap": false, "pred": "7", "right": false}
+{"id": "object_counting#13", "adapter": "alone_d9.pt", "out": "7", "ntok": 1, "cap": false, "pred": "7", "right": false}
+{"id": "object_counting#52", "adapter": "alone_d9.pt", "out": "14", "ntok": 2, "cap": false, "pred": "14", "right": false}
+{"id": "object_counting#208", "adapter": "alone_d9.pt", "out": "14", "ntok": 2, "cap": false, "pred": "14", "right": false}
+{"id": "object_counting#109", "adapter": "alone_d9.pt", "out": "11", "ntok": 2, "cap": false, "pred": "11", "right": false}
+{"id": "object_counting#165", "adapter": "alone_d9.pt", "out": "15", "ntok": 2, "cap": false, "pred": "15", "right": false}
+{"id": "object_counting#60", "adapter": "alone_d9.pt", "out": "14", "ntok": 2, "cap": false, "pred": "14", "right": false}
+{"id": "object_counting#188", "adapter": "alone_d9.pt", "out": "3", "ntok": 1, "cap": false, "pred": "3", "right": true}
+{"id": "object_counting#38", "adapter": "alone_d9.pt", "out": "3", "ntok": 1, "cap": false, "pred": "3", "right": true}
+{"id": "object_counting#151", "adapter": "alone_d9.pt", "out": "2", "ntok": 1, "cap": false, "pred": "2", "right": true}
+{"id": "object_counting#221", "adapter": "alone_d9.pt", "out": "5", "ntok": 1, "cap": false, "pred": "5", "right": false}
+{"id": "object_counting#169", "adapter": "alone_d9.pt", "out": "7", "ntok": 1, "cap": false, "pred": "7", "right": false}
+{"id": "object_counting#181", "adapter": "alone_d9.pt", "out": "5", "ntok": 1, "cap": false, "pred": "5", "right": true}
+{"id": "object_counting#49", "adapter": "alone_d9.pt", "out": "15", "ntok": 2, "cap": false, "pred": "15", "right": false}
+{"id": "object_counting#192", "adapter": "alone_d9.pt", "out": "2", "ntok": 1, "cap": false, "pred": "2", "right": true}
+{"id": "object_counting#88", "adapter": "alone_d9.pt", "out": "15", "ntok": 2, "cap": false, "pred": "15", "right": false}
+{"id": "object_counting#42", "adapter": "alone_d9.pt", "out": "11", "ntok": 2, "cap": false, "pred": "11", "right": false}
+{"id": "object_counting#95", "adapter": "alone_d9.pt", "out": "9", "ntok": 1, "cap": false, "pred": "9", "right": false}
+{"id": "object_counting#191", "adapter": "alone_d9.pt", "out": "11", "ntok": 2, "cap": false, "pred": "11", "right": false}
+{"id": "object_counting#214", "adapter": "alone_d9.pt", "out": "11", "ntok": 2, "cap": false, "pred": "11", "right": false}
+{"id": "object_counting#123", "adapter": "alone_d9.pt", "out": "11", "ntok": 2, "cap": false, "pred": "11", "right": false}
+{"id": "object_counting#121", "adapter": "alone_d9.pt", "out": "5", "ntok": 1, "cap": false, "pred": "5", "right": true}
+{"id": "object_counting#186", "adapter": "alone_d9.pt", "out": "15", "ntok": 2, "cap": false, "pred": "15", "right": false}
+{"id": "object_counting#184", "adapter": "alone_d9.pt", "out": "6", "ntok": 1, "cap": false, "pred": "6", "right": true}
+{"id": "object_counting#171", "adapter": "alone_d9.pt", "out": "2", "ntok": 1, "cap": false, "pred": "2", "right": true}
+{"id": "tracking_shuffled_objects_three_objects#105", "adapter": "alone_d9.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": true}
+{"id": "tracking_shuffled_objects_three_objects#62", "adapter": "alone_d9.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": false}
+{"id": "tracking_shuffled_objects_three_objects#92", "adapter": "alone_d9.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": false}
+{"id": "tracking_shuffled_objects_three_objects#144", "adapter": "alone_d9.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "tracking_shuffled_objects_three_objects#110", "adapter": "alone_d9.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "tracking_shuffled_objects_three_objects#135", "adapter": "alone_d9.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": false}
+{"id": "tracking_shuffled_objects_three_objects#148", "adapter": "alone_d9.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": true}
+{"id": "tracking_shuffled_objects_three_objects#221", "adapter": "alone_d9.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "tracking_shuffled_objects_three_objects#86", "adapter": "alone_d9.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": false}
+{"id": "tracking_shuffled_objects_three_objects#89", "adapter": "alone_d9.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": false}
+{"id": "tracking_shuffled_objects_three_objects#192", "adapter": "alone_d9.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": true}
+{"id": "tracking_shuffled_objects_three_objects#185", "adapter": "alone_d9.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": false}
+{"id": "tracking_shuffled_objects_three_objects#223", "adapter": "alone_d9.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": true}
+{"id": "tracking_shuffled_objects_three_objects#242", "adapter": "alone_d9.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "tracking_shuffled_objects_three_objects#141", "adapter": "alone_d9.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "tracking_shuffled_objects_three_objects#29", "adapter": "alone_d9.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": false}
+{"id": "tracking_shuffled_objects_three_objects#57", "adapter": "alone_d9.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "tracking_shuffled_objects_three_objects#10", "adapter": "alone_d9.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": false}
+{"id": "tracking_shuffled_objects_three_objects#76", "adapter": "alone_d9.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": false}
+{"id": "tracking_shuffled_objects_three_objects#194", "adapter": "alone_d9.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "tracking_shuffled_objects_three_objects#195", "adapter": "alone_d9.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": false}
+{"id": "tracking_shuffled_objects_three_objects#136", "adapter": "alone_d9.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": false}
+{"id": "tracking_shuffled_objects_three_objects#154", "adapter": "alone_d9.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": true}
+{"id": "tracking_shuffled_objects_three_objects#78", "adapter": "alone_d9.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": false}
+{"id": "tracking_shuffled_objects_three_objects#198", "adapter": "alone_d9.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": false}
+{"id": "tracking_shuffled_objects_three_objects#235", "adapter": "alone_d9.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": true}
+{"id": "tracking_shuffled_objects_three_objects#184", "adapter": "alone_d9.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": false}
+{"id": "tracking_shuffled_objects_three_objects#48", "adapter": "alone_d9.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": false}
+{"id": "tracking_shuffled_objects_three_objects#190", "adapter": "alone_d9.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": false}
+{"id": "tracking_shuffled_objects_three_objects#52", "adapter": "alone_d9.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": false}

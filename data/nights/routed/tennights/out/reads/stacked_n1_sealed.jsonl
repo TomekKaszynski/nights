@@ -1,0 +1,60 @@
+{"id": "logical_deduction_five_objects#67", "adapter": "alone_d1.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "logical_deduction_five_objects#184", "adapter": "alone_d1.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": false}
+{"id": "logical_deduction_five_objects#133", "adapter": "alone_d1.pt", "out": "(D)", "ntok": 2, "cap": false, "pred": "(D)", "right": true}
+{"id": "logical_deduction_five_objects#8", "adapter": "alone_d1.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": false}
+{"id": "logical_deduction_five_objects#166", "adapter": "alone_d1.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": false}
+{"id": "logical_deduction_five_objects#52", "adapter": "alone_d1.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": true}
+{"id": "logical_deduction_five_objects#202", "adapter": "alone_d1.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": false}
+{"id": "logical_deduction_five_objects#98", "adapter": "alone_d1.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": false}
+{"id": "logical_deduction_five_objects#2", "adapter": "alone_d1.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": false}
+{"id": "logical_deduction_five_objects#221", "adapter": "alone_d1.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": false}
+{"id": "logical_deduction_five_objects#16", "adapter": "alone_d1.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": false}
+{"id": "logical_deduction_five_objects#30", "adapter": "alone_d1.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": false}
+{"id": "logical_deduction_five_objects#159", "adapter": "alone_d1.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": true}
+{"id": "logical_deduction_five_objects#186", "adapter": "alone_d1.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": false}
+{"id": "logical_deduction_five_objects#18", "adapter": "alone_d1.pt", "out": "(A)", "ntok": 2, "cap": false, "pred": "(A)", "right": true}
+{"id": "logical_deduction_five_objects#127", "adapter": "alone_d1.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": true}
+{"id": "logical_deduction_five_objects#238", "adapter": "alone_d1.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": false}
+{"id": "logical_deduction_five_objects#82", "adapter": "alone_d1.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": false}
+{"id": "logical_deduction_five_objects#217", "adapter": "alone_d1.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": true}
+{"id": "logical_deduction_five_objects#153", "adapter": "alone_d1.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": false}
+{"id": "logical_deduction_five_objects#43", "adapter": "alone_d1.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": false}
+{"id": "logical_deduction_five_objects#245", "adapter": "alone_d1.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": true}
+{"id": "logical_deduction_five_objects#208", "adapter": "alone_d1.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": false}
+{"id": "logical_deduction_five_objects#128", "adapter": "alone_d1.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": false}
+{"id": "logical_deduction_five_objects#216", "adapter": "alone_d1.pt", "out": "(E)", "ntok": 2, "cap": false, "pred": "(E)", "right": true}
+{"id": "logical_deduction_five_objects#218", "adapter": "alone_d1.pt", "out": "(B)", "ntok": 2, "cap": false, "pred": "(B)", "right": false}
+{"id": "logical_deduction_five_objects#25", "adapter": "alone_d1.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": false}
+{"id": "logical_deduction_five_objects#136", "adapter": "alone_d1.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": false}
+{"id": "logical_deduction_five_objects#33", "adapter": "alone_d1.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": false}
+{"id": "logical_deduction_five_objects#87", "adapter": "alone_d1.pt", "out": "(C)", "ntok": 2, "cap": false, "pred": "(C)", "right": false}
+{"id": "multistep_arithmetic_two#93", "adapter": "alone_d1.pt", "out": "So the answer is -60", "ntok": 7, "cap": false, "pred": "-60", "right": false}
+{"id": "multistep_arithmetic_two#147", "adapter": "alone_d1.pt", "out": "So the answer is", "ntok": 4, "cap": false, "pred": null, "right": false}
+{"id": "multistep_arithmetic_two#229", "adapter": "alone_d1.pt", "out": "So the answer is -30", "ntok": 7, "cap": false, "pred": "-30", "right": false}
+{"id": "multistep_arithmetic_two#32", "adapter": "alone_d1.pt", "out": "So the answer is -70", "ntok": 7, "cap": false, "pred": "-70", "right": false}
+{"id": "multistep_arithmetic_two#236", "adapter": "alone_d1.pt", "out": "So the answer is 30", "ntok": 7, "cap": false, "pred": "30", "right": false}
+{"id": "multistep_arithmetic_two#45", "adapter": "alone_d1.pt", "out": "So the answer is -30", "ntok": 7, "cap": false, "pred": "-30", "right": false}
+{"id": "multistep_arithmetic_two#101", "adapter": "alone_d1.pt", "out": "So the answer is 1000", "ntok": 9, "cap": false, "pred": "1000", "right": false}
+{"id": "multistep_arithmetic_two#89", "adapter": "alone_d1.pt", "out": "So the answer is -1008", "ntok": 9, "cap": false, "pred": "-1008", "right": false}
+{"id": "multistep_arithmetic_two#26", "adapter": "alone_d1.pt", "out": "So the answer is -10", "ntok": 7, "cap": false, "pred": "-10", "right": false}
+{"id": "multistep_arithmetic_two#234", "adapter": "alone_d1.pt", "out": "So the answer is -100", "ntok": 8, "cap": false, "pred": "-100", "right": false}
+{"id": "multistep_arithmetic_two#29", "adapter": "alone_d1.pt", "out": "So the answer is", "ntok": 4, "cap": false, "pred": null, "right": false}
+{"id": "multistep_arithmetic_two#110", "adapter": "alone_d1.pt", "out": "So the answer is -10", "ntok": 7, "cap": false, "pred": "-10", "right": false}
+{"id": "multistep_arithmetic_two#129", "adapter": "alone_d1.pt", "out": "So the answer is", "ntok": 4, "cap": false, "pred": null, "right": false}
+{"id": "multistep_arithmetic_two#126", "adapter": "alone_d1.pt", "out": "So the answer is -10", "ntok": 7, "cap": false, "pred": "-10", "right": false}
+{"id": "multistep_arithmetic_two#143", "adapter": "alone_d1.pt", "out": "So the answer is 10", "ntok": 7, "cap": false, "pred": "10", "right": false}
+{"id": "multistep_arithmetic_two#6", "adapter": "alone_d1.pt", "out": "So the answer is 10", "ntok": 7, "cap": false, "pred": "10", "right": false}
+{"id": "multistep_arithmetic_two#180", "adapter": "alone_d1.pt", "out": "So the answer is -108", "ntok": 8, "cap": false, "pred": "-108", "right": false}
+{"id": "multistep_arithmetic_two#228", "adapter": "alone_d1.pt", "out": "So the answer is 100", "ntok": 8, "cap": false, "pred": "100", "right": false}
+{"id": "multistep_arithmetic_two#47", "adapter": "alone_d1.pt", "out": "So the answer is 100", "ntok": 8, "cap": false, "pred": "100", "right": false}
+{"id": "multistep_arithmetic_two#61", "adapter": "alone_d1.pt", "out": "So the answer is 30", "ntok": 7, "cap": false, "pred": "30", "right": false}
+{"id": "multistep_arithmetic_two#88", "adapter": "alone_d1.pt", "out": "So the answer is -100", "ntok": 8, "cap": false, "pred": "-100", "right": false}
+{"id": "multistep_arithmetic_two#153", "adapter": "alone_d1.pt", "out": "So the answer is -100", "ntok": 8, "cap": false, "pred": "-100", "right": false}
+{"id": "multistep_arithmetic_two#74", "adapter": "alone_d1.pt", "out": "So the answer is 10", "ntok": 7, "cap": false, "pred": "10", "right": false}
+{"id": "multistep_arithmetic_two#100", "adapter": "alone_d1.pt", "out": "So the answer is 10", "ntok": 7, "cap": false, "pred": "10", "right": false}
+{"id": "multistep_arithmetic_two#42", "adapter": "alone_d1.pt", "out": "So the answer is 100", "ntok": 8, "cap": false, "pred": "100", "right": false}
+{"id": "multistep_arithmetic_two#212", "adapter": "alone_d1.pt", "out": "So the answer is -100", "ntok": 8, "cap": false, "pred": "-100", "right": false}
+{"id": "multistep_arithmetic_two#159", "adapter": "alone_d1.pt", "out": "So the answer is 100", "ntok": 8, "cap": false, "pred": "100", "right": false}
+{"id": "multistep_arithmetic_two#193", "adapter": "alone_d1.pt", "out": "So the answer is -100", "ntok": 8, "cap": false, "pred": "-100", "right": false}
+{"id": "multistep_arithmetic_two#246", "adapter": "alone_d1.pt", "out": "So the answer is -100", "ntok": 8, "cap": false, "pred": "-100", "right": false}
+{"id": "multistep_arithmetic_two#53", "adapter": "alone_d1.pt", "out": "So the answer is 10", "ntok": 7, "cap": false, "pred": "10", "right": false}

@@ -1,0 +1,513 @@
+{
+ "rule": [
+  "  AS RUN       = out/<line>_held.jsonl (cap 1,024);",
+  "  WITH RE-READ = the same, where every item cut at 1,024 or unread was answered once more at cap 2,048",
+  "                 (out/<line>_rr2048.jsonl) and the new answer replaces the old (no third cap) [card ADDENDUM 44, NOTE 1]."
+ ],
+ "path_gate": {
+  "points": -0.75,
+  "redraw95": [
+   -4.62,
+   3.12
+  ],
+  "parity_by_card": false,
+  "short_by": 0.75
+ },
+ "tables": {
+  "p06": {
+   "name": "Qwen3-0.6B plain (bf16)",
+   "as_run": {
+    "right": 308,
+    "n": 800,
+    "pct": 38.5,
+    "wilson95": [
+     35.2,
+     41.9
+    ],
+    "cap_hits": 15,
+    "right_while_capped": 0,
+    "unread": 5,
+    "tokens_per_answer": 164.3
+   },
+   "with_reread": {
+    "right": 309,
+    "n": 800,
+    "pct": 38.62,
+    "wilson95": [
+     35.3,
+     42.0
+    ],
+    "cap_hits": 9,
+    "right_while_capped": 0,
+    "unread": 1,
+    "tokens_per_answer": 169.5
+   },
+   "per_job_as_run": {
+    "causal_judgement": 24,
+    "date_understanding": 15,
+    "dyck_languages": 1,
+    "formal_fallacies": 22,
+    "geometric_shapes": 7,
+    "hyperbaton": 23,
+    "logical_deduction_five_objects": 22,
+    "logical_deduction_three_objects": 16,
+    "movie_recommendation": 17,
+    "multistep_arithmetic_two": 27,
+    "navigate": 19,
+    "object_counting": 16,
+    "penguins_in_a_table": 17,
+    "reasoning_about_colored_objects": 19,
+    "salient_translation_error_detection": 7,
+    "snarks": 19,
+    "temporal_sequences": 11,
+    "tracking_shuffled_objects_five_objects": 10,
+    "tracking_shuffled_objects_three_objects": 15,
+    "word_sorting": 1
+   },
+   "per_job_with_reread": {
+    "causal_judgement": 24,
+    "date_understanding": 16,
+    "dyck_languages": 1,
+    "formal_fallacies": 22,
+    "geometric_shapes": 7,
+    "hyperbaton": 23,
+    "logical_deduction_five_objects": 22,
+    "logical_deduction_three_objects": 16,
+    "movie_recommendation": 17,
+    "multistep_arithmetic_two": 27,
+    "navigate": 19,
+    "object_counting": 16,
+    "penguins_in_a_table": 17,
+    "reasoning_about_colored_objects": 19,
+    "salient_translation_error_detection": 7,
+    "snarks": 19,
+    "temporal_sequences": 11,
+    "tracking_shuffled_objects_five_objects": 10,
+    "tracking_shuffled_objects_three_objects": 15,
+    "word_sorting": 1
+   }
+  },
+  "t323": {
+   "name": "Qwen3-0.6B + the 20 Nov night T323 (bf16)",
+   "as_run": {
+    "right": 455,
+    "n": 800,
+    "pct": 56.88,
+    "wilson95": [
+     53.4,
+     60.3
+    ],
+    "cap_hits": 88,
+    "right_while_capped": 7,
+    "unread": 55,
+    "tokens_per_answer": 472.0
+   },
+   "with_reread": {
+    "right": 467,
+    "n": 800,
+    "pct": 58.38,
+    "wilson95": [
+     54.9,
+     61.7
+    ],
+    "cap_hits": 35,
+    "right_while_capped": 0,
+    "unread": 25,
+    "tokens_per_answer": 500.7
+   },
+   "per_job_as_run": {
+    "causal_judgement": 25,
+    "date_understanding": 18,
+    "dyck_languages": 7,
+    "formal_fallacies": 20,
+    "geometric_shapes": 16,
+    "hyperbaton": 27,
+    "logical_deduction_five_objects": 19,
+    "logical_deduction_three_objects": 31,
+    "movie_recommendation": 18,
+    "multistep_arithmetic_two": 37,
+    "navigate": 33,
+    "object_counting": 25,
+    "penguins_in_a_table": 27,
+    "reasoning_about_colored_objects": 25,
+    "salient_translation_error_detection": 22,
+    "snarks": 23,
+    "temporal_sequences": 29,
+    "tracking_shuffled_objects_five_objects": 30,
+    "tracking_shuffled_objects_three_objects": 23,
+    "word_sorting": 0
+   },
+   "per_job_with_reread": {
+    "causal_judgement": 25,
+    "date_understanding": 18,
+    "dyck_languages": 5,
+    "formal_fallacies": 23,
+    "geometric_shapes": 17,
+    "hyperbaton": 27,
+    "logical_deduction_five_objects": 26,
+    "logical_deduction_three_objects": 33,
+    "movie_recommendation": 18,
+    "multistep_arithmetic_two": 37,
+    "navigate": 33,
+    "object_counting": 25,
+    "penguins_in_a_table": 27,
+    "reasoning_about_colored_objects": 25,
+    "salient_translation_error_detection": 23,
+    "snarks": 23,
+    "temporal_sequences": 29,
+    "tracking_shuffled_objects_five_objects": 29,
+    "tracking_shuffled_objects_three_objects": 24,
+    "word_sorting": 0
+   }
+  },
+  "p17": {
+   "name": "Qwen3-1.7B (bf16)",
+   "as_run": {
+    "right": 461,
+    "n": 800,
+    "pct": 57.62,
+    "wilson95": [
+     54.2,
+     61.0
+    ],
+    "cap_hits": 48,
+    "right_while_capped": 7,
+    "unread": 43,
+    "tokens_per_answer": 446.6
+   },
+   "with_reread": {
+    "right": 471,
+    "n": 800,
+    "pct": 58.88,
+    "wilson95": [
+     55.4,
+     62.2
+    ],
+    "cap_hits": 17,
+    "right_while_capped": 3,
+    "unread": 15,
+    "tokens_per_answer": 461.6
+   },
+   "per_job_as_run": {
+    "causal_judgement": 22,
+    "date_understanding": 29,
+    "dyck_languages": 3,
+    "formal_fallacies": 25,
+    "geometric_shapes": 18,
+    "hyperbaton": 23,
+    "logical_deduction_five_objects": 29,
+    "logical_deduction_three_objects": 36,
+    "movie_recommendation": 17,
+    "multistep_arithmetic_two": 35,
+    "navigate": 33,
+    "object_counting": 20,
+    "penguins_in_a_table": 35,
+    "reasoning_about_colored_objects": 30,
+    "salient_translation_error_detection": 20,
+    "snarks": 18,
+    "temporal_sequences": 19,
+    "tracking_shuffled_objects_five_objects": 17,
+    "tracking_shuffled_objects_three_objects": 24,
+    "word_sorting": 8
+   },
+   "per_job_with_reread": {
+    "causal_judgement": 22,
+    "date_understanding": 29,
+    "dyck_languages": 3,
+    "formal_fallacies": 26,
+    "geometric_shapes": 21,
+    "hyperbaton": 26,
+    "logical_deduction_five_objects": 30,
+    "logical_deduction_three_objects": 35,
+    "movie_recommendation": 17,
+    "multistep_arithmetic_two": 35,
+    "navigate": 33,
+    "object_counting": 20,
+    "penguins_in_a_table": 35,
+    "reasoning_about_colored_objects": 30,
+    "salient_translation_error_detection": 20,
+    "snarks": 19,
+    "temporal_sequences": 19,
+    "tracking_shuffled_objects_five_objects": 19,
+    "tracking_shuffled_objects_three_objects": 24,
+    "word_sorting": 8
+   }
+  },
+  "p4_nf4": {
+   "name": "Qwen3-4B (4-bit NF4)",
+   "as_run": {
+    "right": 587,
+    "n": 800,
+    "pct": 73.38,
+    "wilson95": [
+     70.2,
+     76.3
+    ],
+    "cap_hits": 83,
+    "right_while_capped": 23,
+    "unread": 42,
+    "tokens_per_answer": 451.7
+   },
+   "with_reread": {
+    "right": 597,
+    "n": 800,
+    "pct": 74.62,
+    "wilson95": [
+     71.5,
+     77.5
+    ],
+    "cap_hits": 42,
+    "right_while_capped": 12,
+    "unread": 21,
+    "tokens_per_answer": 492.9
+   },
+   "per_job_as_run": {
+    "causal_judgement": 26,
+    "date_understanding": 31,
+    "dyck_languages": 1,
+    "formal_fallacies": 34,
+    "geometric_shapes": 19,
+    "hyperbaton": 33,
+    "logical_deduction_five_objects": 33,
+    "logical_deduction_three_objects": 39,
+    "movie_recommendation": 24,
+    "multistep_arithmetic_two": 38,
+    "navigate": 37,
+    "object_counting": 34,
+    "penguins_in_a_table": 38,
+    "reasoning_about_colored_objects": 39,
+    "salient_translation_error_detection": 27,
+    "snarks": 28,
+    "temporal_sequences": 34,
+    "tracking_shuffled_objects_five_objects": 31,
+    "tracking_shuffled_objects_three_objects": 34,
+    "word_sorting": 7
+   },
+   "per_job_with_reread": {
+    "causal_judgement": 26,
+    "date_understanding": 31,
+    "dyck_languages": 1,
+    "formal_fallacies": 35,
+    "geometric_shapes": 20,
+    "hyperbaton": 32,
+    "logical_deduction_five_objects": 37,
+    "logical_deduction_three_objects": 39,
+    "movie_recommendation": 24,
+    "multistep_arithmetic_two": 38,
+    "navigate": 37,
+    "object_counting": 34,
+    "penguins_in_a_table": 38,
+    "reasoning_about_colored_objects": 39,
+    "salient_translation_error_detection": 27,
+    "snarks": 28,
+    "temporal_sequences": 38,
+    "tracking_shuffled_objects_five_objects": 31,
+    "tracking_shuffled_objects_three_objects": 35,
+    "word_sorting": 7
+   }
+  },
+  "p8_nf4": {
+   "name": "Qwen3-8B (4-bit NF4)",
+   "as_run": {
+    "right": 633,
+    "n": 800,
+    "pct": 79.12,
+    "wilson95": [
+     76.2,
+     81.8
+    ],
+    "cap_hits": 39,
+    "right_while_capped": 7,
+    "unread": 21,
+    "tokens_per_answer": 419.1
+   },
+   "with_reread": {
+    "right": 644,
+    "n": 800,
+    "pct": 80.5,
+    "wilson95": [
+     77.6,
+     83.1
+    ],
+    "cap_hits": 17,
+    "right_while_capped": 3,
+    "unread": 10,
+    "tokens_per_answer": 435.8
+   },
+   "per_job_as_run": {
+    "causal_judgement": 27,
+    "date_understanding": 35,
+    "dyck_languages": 3,
+    "formal_fallacies": 37,
+    "geometric_shapes": 28,
+    "hyperbaton": 39,
+    "logical_deduction_five_objects": 37,
+    "logical_deduction_three_objects": 39,
+    "movie_recommendation": 24,
+    "multistep_arithmetic_two": 40,
+    "navigate": 40,
+    "object_counting": 36,
+    "penguins_in_a_table": 40,
+    "reasoning_about_colored_objects": 32,
+    "salient_translation_error_detection": 21,
+    "snarks": 30,
+    "temporal_sequences": 36,
+    "tracking_shuffled_objects_five_objects": 38,
+    "tracking_shuffled_objects_three_objects": 38,
+    "word_sorting": 13
+   },
+   "per_job_with_reread": {
+    "causal_judgement": 27,
+    "date_understanding": 35,
+    "dyck_languages": 7,
+    "formal_fallacies": 38,
+    "geometric_shapes": 28,
+    "hyperbaton": 39,
+    "logical_deduction_five_objects": 37,
+    "logical_deduction_three_objects": 39,
+    "movie_recommendation": 24,
+    "multistep_arithmetic_two": 40,
+    "navigate": 40,
+    "object_counting": 36,
+    "penguins_in_a_table": 40,
+    "reasoning_about_colored_objects": 35,
+    "salient_translation_error_detection": 21,
+    "snarks": 30,
+    "temporal_sequences": 39,
+    "tracking_shuffled_objects_five_objects": 38,
+    "tracking_shuffled_objects_three_objects": 38,
+    "word_sorting": 13
+   }
+  }
+ },
+ "reread": {
+  "p06": {
+   "cut_or_unread_at_1024": 17,
+   "reread_done": 17,
+   "complete": true,
+   "finished_at_2048": 8,
+   "still_cut_at_2048": 9,
+   "unread_at_2048": 1,
+   "right_at_2048": 1,
+   "right_before_among_them": 0
+  },
+  "t323": {
+   "cut_or_unread_at_1024": 88,
+   "reread_done": 88,
+   "complete": true,
+   "finished_at_2048": 53,
+   "still_cut_at_2048": 35,
+   "unread_at_2048": 25,
+   "right_at_2048": 19,
+   "right_before_among_them": 7
+  },
+  "p17": {
+   "cut_or_unread_at_1024": 63,
+   "reread_done": 63,
+   "complete": true,
+   "finished_at_2048": 46,
+   "still_cut_at_2048": 17,
+   "unread_at_2048": 15,
+   "right_at_2048": 17,
+   "right_before_among_them": 7
+  },
+  "p4_nf4": {
+   "cut_or_unread_at_1024": 83,
+   "reread_done": 83,
+   "complete": true,
+   "finished_at_2048": 41,
+   "still_cut_at_2048": 42,
+   "unread_at_2048": 21,
+   "right_at_2048": 33,
+   "right_before_among_them": 23
+  },
+  "p8_nf4": {
+   "cut_or_unread_at_1024": 41,
+   "reread_done": 41,
+   "complete": true,
+   "finished_at_2048": 24,
+   "still_cut_at_2048": 17,
+   "unread_at_2048": 10,
+   "right_at_2048": 18,
+   "right_before_among_them": 7
+  }
+ },
+ "gaps": {
+  "as_run": {
+   "t323 minus p06": {
+    "points": 18.38,
+    "redraw95": [
+     14.38,
+     22.25
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "t323 minus p17": {
+    "points": -0.75,
+    "redraw95": [
+     -4.62,
+     3.12
+    ],
+    "parity_by_card": false,
+    "short_by": 0.75
+   },
+   "t323 minus p4_nf4": {
+    "points": -16.5,
+    "redraw95": [
+     -20.12,
+     -12.62
+    ],
+    "parity_by_card": false,
+    "short_by": 16.5
+   },
+   "t323 minus p8_nf4": {
+    "points": -22.25,
+    "redraw95": [
+     -25.75,
+     -18.75
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   }
+  },
+  "with_reread": {
+   "t323 minus p06": {
+    "points": 19.75,
+    "redraw95": [
+     15.75,
+     23.62
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   },
+   "t323 minus p17": {
+    "points": -0.5,
+    "redraw95": [
+     -4.62,
+     3.5
+    ],
+    "parity_by_card": false,
+    "short_by": 0.5
+   },
+   "t323 minus p4_nf4": {
+    "points": -16.25,
+    "redraw95": [
+     -19.88,
+     -12.5
+    ],
+    "parity_by_card": false,
+    "short_by": 16.25
+   },
+   "t323 minus p8_nf4": {
+    "points": -22.12,
+    "redraw95": [
+     -25.62,
+     -18.75
+    ],
+    "parity_by_card": null,
+    "short_by": null
+   }
+  }
+ }
+}

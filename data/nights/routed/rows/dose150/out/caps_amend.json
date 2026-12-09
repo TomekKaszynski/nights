@@ -1,0 +1,38 @@
+[
+ {
+  "families": [
+   "temporal_sequences"
+  ],
+  "cap": 640,
+  "on": "rehearsal",
+  "written": "2026-11-20 11:47:41 CET",
+  "hits": {
+   "temporal_sequences": "6/44"
+  },
+  "prev_rate": 0.13636363636363635
+ },
+ {
+  "families": [
+   "word_sorting"
+  ],
+  "cap": 1280,
+  "on": "rehearsal",
+  "written": "2026-11-20 11:47:41 CET",
+  "hits": {
+   "word_sorting": "8/40"
+  },
+  "prev_rate": 0.2
+ },
+ {
+  "families": [
+   "logical_deduction_seven_objects"
+  ],
+  "cap": 1280,
+  "on": "fresh",
+  "written": "2026-11-20 12:36:50 CET",
+  "hits": {
+   "logical_deduction_seven_objects": "9/50"
+  },
+  "prev_rate": 0.18
+ }
+]

@@ -1,0 +1,4 @@
+{
+ "check_plain": "mine",
+ "rule": "this row's check_plain_mine320.jsonl = the sibling's arm A rows for stream items + my own answers (same prompt, cap 320) for the extras' check fifth"
+}

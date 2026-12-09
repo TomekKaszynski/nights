@@ -1,0 +1,117 @@
+{
+ "rule": "|mine - sibling| > 2 points pooled over the 200 check items -> mine; else the sibling arm A",
+ "n": 200,
+ "sibling_right": 72,
+ "mine_right": 74,
+ "diff_points": 1.0,
+ "same_reading": 169,
+ "same_text": 90,
+ "sibling_tokens": 28973,
+ "mine_tokens": 29130,
+ "sibling_cap": 18,
+ "mine_cap": 19,
+ "per_family": {
+  "causal_judgement": {
+   "n": 10,
+   "sibling": 4,
+   "mine": 4
+  },
+  "date_understanding": {
+   "n": 10,
+   "sibling": 8,
+   "mine": 7
+  },
+  "dyck_languages": {
+   "n": 9,
+   "sibling": 0,
+   "mine": 0
+  },
+  "formal_fallacies": {
+   "n": 9,
+   "sibling": 2,
+   "mine": 2
+  },
+  "geometric_shapes": {
+   "n": 9,
+   "sibling": 2,
+   "mine": 2
+  },
+  "hyperbaton": {
+   "n": 11,
+   "sibling": 4,
+   "mine": 5
+  },
+  "logical_deduction_five_objects": {
+   "n": 12,
+   "sibling": 5,
+   "mine": 5
+  },
+  "logical_deduction_three_objects": {
+   "n": 10,
+   "sibling": 7,
+   "mine": 7
+  },
+  "movie_recommendation": {
+   "n": 9,
+   "sibling": 5,
+   "mine": 5
+  },
+  "multistep_arithmetic_two": {
+   "n": 8,
+   "sibling": 4,
+   "mine": 4
+  },
+  "navigate": {
+   "n": 10,
+   "sibling": 3,
+   "mine": 5
+  },
+  "object_counting": {
+   "n": 10,
+   "sibling": 4,
+   "mine": 4
+  },
+  "penguins_in_a_table": {
+   "n": 10,
+   "sibling": 6,
+   "mine": 5
+  },
+  "reasoning_about_colored_objects": {
+   "n": 10,
+   "sibling": 4,
+   "mine": 5
+  },
+  "salient_translation_error_detection": {
+   "n": 10,
+   "sibling": 1,
+   "mine": 1
+  },
+  "snarks": {
+   "n": 10,
+   "sibling": 7,
+   "mine": 6
+  },
+  "temporal_sequences": {
+   "n": 11,
+   "sibling": 1,
+   "mine": 0
+  },
+  "tracking_shuffled_objects_five_objects": {
+   "n": 10,
+   "sibling": 1,
+   "mine": 1
+  },
+  "tracking_shuffled_objects_three_objects": {
+   "n": 10,
+   "sibling": 4,
+   "mine": 6
+  },
+  "word_sorting": {
+   "n": 12,
+   "sibling": 0,
+   "mine": 0
+  }
+ },
+ "check_plain": "sibling_arm_A",
+ "written": "2026-11-20 11:26:30 CET"
+}

@@ -1,0 +1,35 @@
+{
+ "rule": "plain cap 640 for a family over 10% cap hits at 320 (arm A, its 100 stream items); else 320; habit 320",
+ "cap_hits_at_320": {
+  "causal_judgement": "1/100",
+  "date_understanding": "0/100",
+  "dyck_languages": "7/100",
+  "formal_fallacies": "67/100",
+  "geometric_shapes": "6/100",
+  "hyperbaton": "0/100",
+  "logical_deduction_five_objects": "40/100",
+  "logical_deduction_seven_objects": "30/40",
+  "logical_deduction_three_objects": "0/100",
+  "movie_recommendation": "0/100",
+  "multistep_arithmetic_two": "0/100",
+  "navigate": "0/100",
+  "object_counting": "1/100",
+  "penguins_in_a_table": "1/100",
+  "reasoning_about_colored_objects": "0/100",
+  "salient_translation_error_detection": "0/100",
+  "snarks": "0/100",
+  "temporal_sequences": "9/100",
+  "tracking_shuffled_objects_five_objects": "17/100",
+  "tracking_shuffled_objects_seven_objects": "20/40",
+  "tracking_shuffled_objects_three_objects": "0/100",
+  "word_sorting": "17/100"
+ },
+ "raised": [
+  "formal_fallacies",
+  "logical_deduction_five_objects",
+  "logical_deduction_seven_objects",
+  "tracking_shuffled_objects_five_objects",
+  "tracking_shuffled_objects_seven_objects",
+  "word_sorting"
+ ]
+}

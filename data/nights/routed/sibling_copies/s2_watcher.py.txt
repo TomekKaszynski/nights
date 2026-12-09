@@ -1,0 +1,112 @@
+"""STAGE 2, part 1 (no model; reads no answers): the watcher's pointer and the word search over the stream.
+For every event: the store = every READ event before its chunk's first event (chunks of 64 by stream index).
+Saves per event the 20 best store items by her inner state (cosine, centred, first token dropped) with their
+cosines, and the 20 best by TF-IDF word search. Also the label-only pointer check on the left-out items."""
+import collections
+import json
+import re
+import sys
+
+import numpy as np
+
+import iv_common as C
+
+CHUNK = 64
+TOPK = 20
+STOP = set("""i me my myself we our ours ourselves you your yours yourself yourselves he him his himself she her
+hers herself it its itself they them their theirs themselves what which who whom this that these those am is are
+was were be been being have has had having do does did doing a an the and but if or because as until while of at
+by for with about against between into through during before after above below to from up down in out on off over
+under again further then once here there when where why how all any both each few more most other some such no
+nor not only own same so than too very s t can will just don should now d ll m o re ve y ain aren couldn didn
+doesn hadn hasn haven isn ma mightn mustn needn shan shouldn wasn weren won wouldn""".split())
+
+
+def words(text):
+    return [t for t in re.findall(r'[a-z]+', text.lower()) if len(t) >= 2 and t not in STOP]
+
+
+def unit(x):
+    return x / np.linalg.norm(x, axis=-1, keepdims=True).clip(1e-9)
+
+
+def main():
+    items, _ = C.load_items()
+    ev = C.load_stream()
+    ch = json.load(open(f'{C.OUT}/watcher_choice.json'))['chosen']
+    ids = json.load(open(f'{C.OUT}/emb_ids.json'))
+    pos = {i: k for k, i in enumerate(ids)}
+    E = np.load(f'{C.OUT}/emb_{ch["layer"]}.npy')
+    mu = np.load(f'{C.OUT}/centre_vec.npy')
+    Z = unit(E - mu)
+    cut = ch['cutoff']
+    n = len(ev)
+    read_idx = [k for k, e in enumerate(ev) if e['role'] == 'read']
+    # word vectors
+    toks = [collections.Counter(words(items[e['id']]['input'])) for e in ev]
+    df_all = collections.Counter(w for c in toks for w in c)
+    vocab = {w: j for j, w in enumerate(sorted(w for w, d in df_all.items() if d >= 2))}
+    X = np.zeros((n, len(vocab)), dtype=np.float32)
+    for k, c in enumerate(toks):
+        for w, v in c.items():
+            if w in vocab:
+                X[k, vocab[w]] = v
+    out = []
+    for c0 in range(0, n, CHUNK):
+        store = [k for k in read_idx if k < c0]
+        if store:
+            S = Z[[pos[ev[k]['id']] for k in store]]
+            Xs = X[store]
+            dfv = (Xs > 0).sum(0)
+            idf = np.log((1 + len(store)) / (1 + dfv)) + 1
+            Ws = Xs * idf
+            ns = np.linalg.norm(Ws, axis=1).clip(1e-9)
+        for k in range(c0, min(n, c0 + CHUNK)):
+            rec = dict(t=k, id=ev[k]['id'], store_n=len(store), ptr=[], ptr_cos=[], words=[], words_score=[])
+            if store:
+                q = Z[pos[ev[k]['id']]]
+                cs = np.round(S @ q, 6)
+                o = np.argsort(-cs, kind='stable')[:TOPK]
+                rec['ptr'] = [store[j] for j in o]
+                rec['ptr_cos'] = [float(cs[j]) for j in o]
+                wq = X[k] * idf
+                sc = np.round((Ws @ wq) / (ns * max(np.linalg.norm(wq), 1e-9)), 6)
+                o = np.argsort(-sc, kind='stable')[:TOPK]
+                rec['words'] = [store[j] for j in o]
+                rec['words_score'] = [float(sc[j]) for j in o]
+            rec['speaks_cut'] = bool(store) and rec['ptr_cos'][0] > cut
+            out.append(rec)
+    C.save_json('watcher_trace.json', dict(written=C.now(), cutoff=cut, chunk=CHUNK, choice=ch, events=out))
+    # label-only check on the left-out items against the first-half store (no answers read)
+    half = sum(1 for e in ev if e['half'] == 1)
+    store = [k for k in read_idx if k < half]
+    S = Z[[pos[ev[k]['id']] for k in store]]
+    left = [i for i in ids if items[i]['role'] == 'left_out']
+    t1 = sp = spr = 0
+    for i in left:
+        cs = S @ Z[pos[i]]
+        j = int(np.argmax(cs))
+        same = items[ev[store[j]]['id']]['fam'] == items[i]['fam']
+        t1 += same
+        sp += cs[j] > cut
+        spr += (cs[j] > cut) and same
+    rep = dict(n_left_out=len(left), store=len(store), top1_same_family=t1, top1_pct=C.pct(t1, len(left)),
+               speaks=int(sp), speaks_pct=C.pct(int(sp), len(left)), speaks_right=int(spr),
+               speaks_right_pct=C.pct(int(spr), len(left)))
+    # stream trace summary (labels only)
+    rr = [r for r in out if ev[r['t']]['role'] == 'read' and r['store_n']]
+    def fam(k):
+        return items[ev[k]['id']]['fam']
+    def grp(k):
+        return items[ev[k]['id']]['group']
+    sp = [r for r in rr if r['speaks_cut']]
+    rep['stream'] = dict(read_events_with_store=len(rr), speaks=len(sp), speaks_pct=C.pct(len(sp), len(rr)),
+                         speaks_right_family=sum(fam(r['ptr'][0]) == fam(r['t']) for r in sp),
+                         speaks_right_group=sum(grp(r['ptr'][0]) == grp(r['t']) for r in sp),
+                         top1_right_family_all=sum(fam(r['ptr'][0]) == fam(r['t']) for r in rr))
+    C.save_json('watcher_check.json', rep)
+    print(json.dumps(rep, indent=1))
+
+
+if __name__ == '__main__':
+    main()

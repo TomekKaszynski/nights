@@ -1,0 +1,56 @@
+{
+ "written": "2026-11-20 02:45:22 CET",
+ "n_dev": 1246,
+ "configs": {
+  "L14_raw": {
+   "auc_nearest_same_vs_nearest_other": 1.0,
+   "top1_same_family_pct": 100.0,
+   "mean_cos_own_family": 0.9682,
+   "mean_cos_other_family": 0.8474,
+   "cutoff": 0.964718,
+   "balanced_acc_pct": 100.0,
+   "dev_speaks_right_pct": 99.9,
+   "dev_silent_when_it_should_pct": 100.0,
+   "dev_speaks_when_it_should_be_silent_pct": 0.0
+  },
+  "L14_centred": {
+   "auc_nearest_same_vs_nearest_other": 1.0,
+   "top1_same_family_pct": 100.0,
+   "mean_cos_own_family": 0.7813,
+   "mean_cos_other_family": -0.1676,
+   "cutoff": 0.765605,
+   "balanced_acc_pct": 100.0,
+   "dev_speaks_right_pct": 99.9,
+   "dev_silent_when_it_should_pct": 100.0,
+   "dev_speaks_when_it_should_be_silent_pct": 0.0
+  },
+  "LAST_raw": {
+   "auc_nearest_same_vs_nearest_other": 1.0,
+   "top1_same_family_pct": 100.0,
+   "mean_cos_own_family": 0.9515,
+   "mean_cos_other_family": 0.7746,
+   "cutoff": 0.943772,
+   "balanced_acc_pct": 100.0,
+   "dev_speaks_right_pct": 100.0,
+   "dev_silent_when_it_should_pct": 100.0,
+   "dev_speaks_when_it_should_be_silent_pct": 0.0
+  },
+  "LAST_centred": {
+   "auc_nearest_same_vs_nearest_other": 1.0,
+   "top1_same_family_pct": 100.0,
+   "mean_cos_own_family": 0.7501,
+   "mean_cos_other_family": -0.1783,
+   "cutoff": 0.696047,
+   "balanced_acc_pct": 100.0,
+   "dev_speaks_right_pct": 100.0,
+   "dev_silent_when_it_should_pct": 100.0,
+   "dev_speaks_when_it_should_be_silent_pct": 0.0
+  }
+ },
+ "chosen": {
+  "layer": "L14",
+  "centring": "centred",
+  "cutoff": 0.7656049728393555,
+  "rule": "highest dev AUC (tie -> L14 centred); cut-off = best dev balanced accuracy (ties -> higher)"
+ }
+}
